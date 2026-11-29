@@ -63,6 +63,7 @@ test('independent uploaded history supports forecast and inventory; mobile is us
  const lines=['Date,SKU,Quantity,Revenue,Unit Cost,Stock,Lead Time'];
  for(let i=0;i<70;i++)lines.push(`${new Date(Date.UTC(2025,0,1+i)).toISOString().slice(0,10)},SERVICE-01,10,100,5,0,2`);
  await page.getByLabel('Upload dataset file').setInputFiles({name:'independent-history.csv',mimeType:'text/csv',buffer:Buffer.from(lines.join('\n'))});
+ await expect(page.getByRole('button',{name:'Validate & review'})).toBeVisible({timeout:15000});
  await page.getByRole('button',{name:'Validate & review'}).click();await page.getByRole('button',{name:'Confirm & process'}).click();await expect(page.getByRole('heading',{name:'Analytical capabilities'})).toBeVisible();
  await page.getByRole('link',{name:'Demand forecasts',exact:true}).click();await page.getByLabel('Forecast horizon').selectOption('7');
  await expect(page.getByRole('heading',{name:'Demand outlook'})).toBeVisible();await expect(page.locator('.analytics-kpi').filter({hasText:'7-day forecast'})).toContainText('70');
