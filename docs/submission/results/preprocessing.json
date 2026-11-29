@@ -1,0 +1,83 @@
+{
+  "summary": {
+    "total_records": 2190,
+    "valid_records": 2190,
+    "invalid_records": 0,
+    "processed_records": 2190,
+    "excluded_records": 0,
+    "duplicate_records": 0,
+    "missing_values": 0,
+    "missing_by_field": {
+      "date": 0,
+      "product_id": 0,
+      "product_name": 0,
+      "category": 0,
+      "quantity": 0,
+      "unit_price": 0,
+      "unit_cost": 0,
+      "revenue": 0,
+      "inventory": 0,
+      "lead_time": 0,
+      "customer_id": 0,
+      "region": 0,
+      "promotion": 0
+    },
+    "completeness": 100.0,
+    "outlier_records": 3,
+    "quality_score": 100.0,
+    "date_start": "2025-01-01",
+    "date_end": "2025-12-31",
+    "unique_products": 6,
+    "available_fields": [
+      "category",
+      "customer_id",
+      "date",
+      "inventory",
+      "lead_time",
+      "product_id",
+      "product_name",
+      "promotion",
+      "quantity",
+      "region",
+      "revenue",
+      "unit_cost",
+      "unit_price"
+    ],
+    "actions": [
+      "Preserved original file; normalized 2190 source records.",
+      "Trimmed 0 mapped text values; normalized mapped dates/numbers with your selected conventions.",
+      "Derived 0 missing revenue values from quantity \u00d7 unit price.",
+      "Exact duplicate removal disabled; repeated transactions may be legitimate.",
+      "Invalid-row quarantine enabled; excluded 0 records in total.",
+      "Preserved 1 custom columns with custom__ prefixes.",
+      "Ignored 0 entirely blank source rows; retained them in the original file.",
+      "Outliers and signed measures are flagged, never automatically removed."
+    ],
+    "score_method": "100 \u00d7 (0.50 \u00d7 valid-row ratio + 0.30 \u00d7 mapped-field completeness before derivation + 0.20 \u00d7 exact-source uniqueness). Descriptive quality, not model suitability."
+  },
+  "options": {
+    "mapping": {
+      "date": "order_date",
+      "product_id": "sku",
+      "product_name": "product_name",
+      "category": "category",
+      "quantity": "units_sold",
+      "unit_price": "selling_price",
+      "unit_cost": "unit_cost",
+      "revenue": "revenue",
+      "inventory": "current_inventory",
+      "lead_time": "supplier_lead_time",
+      "customer_id": "customer_id",
+      "region": "region",
+      "promotion": "promotion"
+    },
+    "sheet": null,
+    "currency": "INR",
+    "unit": "units",
+    "date_format": "auto",
+    "number_format": "decimal_dot",
+    "remove_duplicates": false,
+    "quarantine_invalid": true,
+    "derive_revenue": true
+  }
+}

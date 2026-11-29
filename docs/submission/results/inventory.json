@@ -1,0 +1,167 @@
+{
+  "rows": [
+    {
+      "product": "P001",
+      "stock": 200.0,
+      "stock_date": "2025-12-31",
+      "demand_as_of": "2025-12-31",
+      "forecast_daily": 10.495337,
+      "lead_days": 3.0,
+      "lead_source": "Observed",
+      "safety_stock": 10,
+      "reorder_point": 41,
+      "target_stock": 188,
+      "reorder_quantity": 0,
+      "days_cover": 19.1,
+      "risk": "Healthy",
+      "abc_class": "C",
+      "abc_revenue": 54930.0,
+      "slow_moving": false,
+      "demand_method": "Random Forest",
+      "recommendation": "Monitor stock at the next review."
+    },
+    {
+      "product": "P002",
+      "stock": 230.0,
+      "stock_date": "2025-12-31",
+      "demand_as_of": "2025-12-31",
+      "forecast_daily": 10.892857,
+      "lead_days": 4.0,
+      "lead_source": "Observed",
+      "safety_stock": 13,
+      "reorder_point": 57,
+      "target_stock": 209,
+      "reorder_quantity": 0,
+      "days_cover": 21.1,
+      "risk": "Healthy",
+      "abc_class": "B",
+      "abc_revenue": 108399.0,
+      "slow_moving": false,
+      "demand_method": "Observed trailing 28-day mean",
+      "recommendation": "Monitor stock at the next review."
+    },
+    {
+      "product": "P003",
+      "stock": 260.0,
+      "stock_date": "2025-12-31",
+      "demand_as_of": "2025-12-31",
+      "forecast_daily": 15.25,
+      "lead_days": 5.0,
+      "lead_source": "Observed",
+      "safety_stock": 12,
+      "reorder_point": 89,
+      "target_stock": 302,
+      "reorder_quantity": 0,
+      "days_cover": 17.0,
+      "risk": "Healthy",
+      "abc_class": "A",
+      "abc_revenue": 179738.0,
+      "slow_moving": false,
+      "demand_method": "Observed trailing 28-day mean",
+      "recommendation": "Monitor stock at the next review."
+    },
+    {
+      "product": "P004",
+      "stock": 290.0,
+      "stock_date": "2025-12-31",
+      "demand_as_of": "2025-12-31",
+      "forecast_daily": 17.607143,
+      "lead_days": 6.0,
+      "lead_source": "Observed",
+      "safety_stock": 15,
+      "reorder_point": 121,
+      "target_stock": 367,
+      "reorder_quantity": 0,
+      "days_cover": 16.5,
+      "risk": "Healthy",
+      "abc_class": "A",
+      "abc_revenue": 274989.0,
+      "slow_moving": false,
+      "demand_method": "Observed trailing 28-day mean",
+      "recommendation": "Monitor stock at the next review."
+    },
+    {
+      "product": "P005",
+      "stock": 320.0,
+      "stock_date": "2025-12-31",
+      "demand_as_of": "2025-12-31",
+      "forecast_daily": 20.607143,
+      "lead_days": 7.0,
+      "lead_source": "Observed",
+      "safety_stock": 13,
+      "reorder_point": 157,
+      "target_stock": 446,
+      "reorder_quantity": 0,
+      "days_cover": 15.5,
+      "risk": "Healthy",
+      "abc_class": "A",
+      "abc_revenue": 390993.0,
+      "slow_moving": false,
+      "demand_method": "Observed trailing 28-day mean",
+      "recommendation": "Monitor stock at the next review."
+    },
+    {
+      "product": "P006",
+      "stock": 350.0,
+      "stock_date": "2025-12-31",
+      "demand_as_of": "2025-12-31",
+      "forecast_daily": 24.285714,
+      "lead_days": 8.0,
+      "lead_source": "Observed",
+      "safety_stock": 16,
+      "reorder_point": 210,
+      "target_stock": 550,
+      "reorder_quantity": 0,
+      "days_cover": 14.4,
+      "risk": "Healthy",
+      "abc_class": "A",
+      "abc_revenue": 515515.0,
+      "slow_moving": false,
+      "demand_method": "Observed trailing 28-day mean",
+      "recommendation": "Monitor stock at the next review."
+    }
+  ],
+  "excluded": [],
+  "unexamined_products": 0,
+  "at_risk": 0,
+  "reorder_units": 0,
+  "assumptions": {
+    "service_level": 0.95,
+    "fallback_lead_days": 7,
+    "review_days": 14,
+    "slow_days_threshold": 90
+  },
+  "classifications": [
+    {
+      "product": "P001",
+      "abc_class": "C",
+      "revenue": 54930.0
+    },
+    {
+      "product": "P002",
+      "abc_class": "B",
+      "revenue": 108399.0
+    },
+    {
+      "product": "P003",
+      "abc_class": "A",
+      "revenue": 179738.0
+    },
+    {
+      "product": "P004",
+      "abc_class": "A",
+      "revenue": 274989.0
+    },
+    {
+      "product": "P005",
+      "abc_class": "A",
+      "revenue": 390993.0
+    },
+    {
+      "product": "P006",
+      "abc_class": "A",
+      "revenue": 515515.0
+    }
+  ],
+  "methodology": "Demand uses a matching persisted 30-day forecast when available, otherwise the observed trailing 28-day mean; opening inventory never trains a full catalogue. Excess means stock exceeds twice target stock. ABC uses historical (not annualized) non-negative revenue totals only for products with complete revenue coverage; A covers the first 80% and B the next 15%, including the threshold-crossing item; C the remainder. Missing revenue yields no class. Slow-moving means positive stock with more than the configured days of forecast/observed demand coverage, including zero demand. Safety stock = normal service factor \u00d7 observed last-28-day demand standard deviation \u00d7 sqrt(lead days). Reorder point = mean daily demand \u00d7 lead + safety stock. If at/below the point, buy to lead + review coverage plus safety stock. No on-order, reserved stock, MOQ or supplier variability is available; recommendations are indicative. Stock snapshots not aligned to the final demand date suppress purchasing quantities. Only the first 200 identified products are evaluated."
+}

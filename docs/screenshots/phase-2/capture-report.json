@@ -1,0 +1,27 @@
+{
+  "screenshots": [
+    "quality-desktop-light",
+    "quality-desktop-light-full",
+    "quality-desktop-dark",
+    "analytics-desktop-dark",
+    "analytics-desktop-dark-full",
+    "analytics-desktop-light",
+    "analytics-desktop-light-full",
+    "seasonality-desktop-light",
+    "analytics-mobile-light",
+    "analytics-mobile-light-top",
+    "analytics-mobile-dark",
+    "analytics-mobile-dark-metrics",
+    "quality-mobile-dark",
+    "quality-mobile-light",
+    "mapping-desktop-light",
+    "validation-desktop-light",
+    "mapping-mobile-light"
+  ],
+  "page_errors": [],
+  "viewports": [
+    "1440x1000",
+    "390x844"
+  ],
+  "data": "Synthetic demonstration only"
+}

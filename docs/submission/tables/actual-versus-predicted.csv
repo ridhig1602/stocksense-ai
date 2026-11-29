@@ -1,0 +1,449 @@
+target,model,split,date,actual,predicted
+Product P001,Weekly seasonal naive,validation,2025-11-06,9.0,12.0
+Product P001,Weekly seasonal naive,validation,2025-11-07,9.0,5.0
+Product P001,Weekly seasonal naive,validation,2025-11-08,4.0,9.0
+Product P001,Weekly seasonal naive,validation,2025-11-09,5.0,7.0
+Product P001,Weekly seasonal naive,validation,2025-11-10,8.0,6.0
+Product P001,Weekly seasonal naive,validation,2025-11-11,7.0,8.0
+Product P001,Weekly seasonal naive,validation,2025-11-12,8.0,9.0
+Product P001,Weekly seasonal naive,validation,2025-11-13,9.0,12.0
+Product P001,Weekly seasonal naive,validation,2025-11-14,4.0,5.0
+Product P001,Weekly seasonal naive,validation,2025-11-15,10.0,9.0
+Product P001,Weekly seasonal naive,validation,2025-11-16,11.0,7.0
+Product P001,Weekly seasonal naive,validation,2025-11-17,10.0,6.0
+Product P001,Weekly seasonal naive,validation,2025-11-18,12.0,8.0
+Product P001,Weekly seasonal naive,validation,2025-11-19,11.0,9.0
+Product P001,Weekly seasonal naive,validation,2025-11-20,8.0,12.0
+Product P001,Weekly seasonal naive,validation,2025-11-21,8.0,5.0
+Product P001,Weekly seasonal naive,validation,2025-11-22,3.0,9.0
+Product P001,Weekly seasonal naive,validation,2025-11-23,9.0,7.0
+Product P001,Weekly seasonal naive,validation,2025-11-24,10.0,6.0
+Product P001,Weekly seasonal naive,validation,2025-11-25,11.0,8.0
+Product P001,Weekly seasonal naive,validation,2025-11-26,3.0,9.0
+Product P001,Weekly seasonal naive,validation,2025-11-27,12.0,12.0
+Product P001,Weekly seasonal naive,validation,2025-11-28,8.0,5.0
+Product P001,Weekly seasonal naive,validation,2025-11-29,13.0,9.0
+Product P001,Weekly seasonal naive,validation,2025-11-30,15.0,7.0
+Product P001,Weekly seasonal naive,validation,2025-12-01,11.0,6.0
+Product P001,Weekly seasonal naive,validation,2025-12-02,11.0,8.0
+Product P001,Weekly seasonal naive,validation,2025-12-03,10.0,9.0
+Product P001,Weekly seasonal naive,test,2025-12-04,6.0,12.0
+Product P001,Weekly seasonal naive,test,2025-12-05,6.0,8.0
+Product P001,Weekly seasonal naive,test,2025-12-06,8.0,13.0
+Product P001,Weekly seasonal naive,test,2025-12-07,12.0,15.0
+Product P001,Weekly seasonal naive,test,2025-12-08,12.0,11.0
+Product P001,Weekly seasonal naive,test,2025-12-09,10.0,11.0
+Product P001,Weekly seasonal naive,test,2025-12-10,14.0,10.0
+Product P001,Weekly seasonal naive,test,2025-12-11,5.0,12.0
+Product P001,Weekly seasonal naive,test,2025-12-12,14.0,8.0
+Product P001,Weekly seasonal naive,test,2025-12-13,7.0,13.0
+Product P001,Weekly seasonal naive,test,2025-12-14,15.0,15.0
+Product P001,Weekly seasonal naive,test,2025-12-15,9.0,11.0
+Product P001,Weekly seasonal naive,test,2025-12-16,6.0,11.0
+Product P001,Weekly seasonal naive,test,2025-12-17,4.0,10.0
+Product P001,Weekly seasonal naive,test,2025-12-18,8.0,12.0
+Product P001,Weekly seasonal naive,test,2025-12-19,10.0,8.0
+Product P001,Weekly seasonal naive,test,2025-12-20,15.0,13.0
+Product P001,Weekly seasonal naive,test,2025-12-21,15.0,15.0
+Product P001,Weekly seasonal naive,test,2025-12-22,8.0,11.0
+Product P001,Weekly seasonal naive,test,2025-12-23,12.0,11.0
+Product P001,Weekly seasonal naive,test,2025-12-24,13.0,10.0
+Product P001,Weekly seasonal naive,test,2025-12-25,13.0,12.0
+Product P001,Weekly seasonal naive,test,2025-12-26,13.0,8.0
+Product P001,Weekly seasonal naive,test,2025-12-27,7.0,13.0
+Product P001,Weekly seasonal naive,test,2025-12-28,9.0,15.0
+Product P001,Weekly seasonal naive,test,2025-12-29,9.0,11.0
+Product P001,Weekly seasonal naive,test,2025-12-30,13.0,11.0
+Product P001,Weekly seasonal naive,test,2025-12-31,12.0,10.0
+Product P001,Linear Regression,validation,2025-11-06,9.0,8.772005267352837
+Product P001,Linear Regression,validation,2025-11-07,9.0,10.659317816906533
+Product P001,Linear Regression,validation,2025-11-08,4.0,10.826406458615143
+Product P001,Linear Regression,validation,2025-11-09,5.0,10.843863187108951
+Product P001,Linear Regression,validation,2025-11-10,8.0,9.87549569221316
+Product P001,Linear Regression,validation,2025-11-11,7.0,8.658910356989884
+Product P001,Linear Regression,validation,2025-11-12,8.0,8.31658328674323
+Product P001,Linear Regression,validation,2025-11-13,9.0,9.198877284515465
+Product P001,Linear Regression,validation,2025-11-14,4.0,9.998877369610842
+Product P001,Linear Regression,validation,2025-11-15,10.0,11.302399852739764
+Product P001,Linear Regression,validation,2025-11-16,11.0,11.175957382400505
+Product P001,Linear Regression,validation,2025-11-17,10.0,10.728694649927082
+Product P001,Linear Regression,validation,2025-11-18,12.0,10.58291492060724
+Product P001,Linear Regression,validation,2025-11-19,11.0,10.315069892885282
+Product P001,Linear Regression,validation,2025-11-20,8.0,10.437251793926416
+Product P001,Linear Regression,validation,2025-11-21,8.0,11.199970855488997
+Product P001,Linear Regression,validation,2025-11-22,3.0,11.672206013532643
+Product P001,Linear Regression,validation,2025-11-23,9.0,11.620402517129973
+Product P001,Linear Regression,validation,2025-11-24,10.0,10.920131928466521
+Product P001,Linear Regression,validation,2025-11-25,11.0,10.125837237450053
+Product P001,Linear Regression,validation,2025-11-26,3.0,10.085430340477586
+Product P001,Linear Regression,validation,2025-11-27,12.0,10.897800520461432
+Product P001,Linear Regression,validation,2025-11-28,8.0,11.914357716266395
+Product P001,Linear Regression,validation,2025-11-29,13.0,12.598970118705225
+Product P001,Linear Regression,validation,2025-11-30,15.0,12.464135936053324
+Product P001,Linear Regression,validation,2025-12-01,11.0,13.496204716746075
+Product P001,Linear Regression,validation,2025-12-02,11.0,12.501719160905076
+Product P001,Linear Regression,validation,2025-12-03,10.0,11.946885210628647
+Product P001,Linear Regression,test,2025-12-04,6.0,7.977589069261144
+Product P001,Linear Regression,test,2025-12-05,6.0,9.229869755725474
+Product P001,Linear Regression,test,2025-12-06,8.0,9.368497095363699
+Product P001,Linear Regression,test,2025-12-07,12.0,10.51581237210769
+Product P001,Linear Regression,test,2025-12-08,12.0,9.689343189020777
+Product P001,Linear Regression,test,2025-12-09,10.0,8.979635387896998
+Product P001,Linear Regression,test,2025-12-10,14.0,8.303652598587881
+Product P001,Linear Regression,test,2025-12-11,5.0,10.089894573576064
+Product P001,Linear Regression,test,2025-12-12,14.0,10.467386346981396
+Product P001,Linear Regression,test,2025-12-13,7.0,11.419591020987847
+Product P001,Linear Regression,test,2025-12-14,15.0,11.68263084755118
+Product P001,Linear Regression,test,2025-12-15,9.0,11.686706164266264
+Product P001,Linear Regression,test,2025-12-16,6.0,10.898553551797825
+Product P001,Linear Regression,test,2025-12-17,4.0,10.311030975142428
+Product P001,Linear Regression,test,2025-12-18,8.0,9.979653531353634
+Product P001,Linear Regression,test,2025-12-19,10.0,10.968498961858518
+Product P001,Linear Regression,test,2025-12-20,15.0,11.581443573050572
+Product P001,Linear Regression,test,2025-12-21,15.0,11.716279864853941
+Product P001,Linear Regression,test,2025-12-22,8.0,11.11693942583911
+Product P001,Linear Regression,test,2025-12-23,12.0,10.43282225991439
+Product P001,Linear Regression,test,2025-12-24,13.0,10.267270409510132
+Product P001,Linear Regression,test,2025-12-25,13.0,11.012666413338511
+Product P001,Linear Regression,test,2025-12-26,13.0,11.643355265750344
+Product P001,Linear Regression,test,2025-12-27,7.0,12.291409591847913
+Product P001,Linear Regression,test,2025-12-28,9.0,12.34219382000101
+Product P001,Linear Regression,test,2025-12-29,9.0,11.80196133281815
+Product P001,Linear Regression,test,2025-12-30,13.0,11.03104673982266
+Product P001,Linear Regression,test,2025-12-31,12.0,10.558202941747656
+Product P001,Random Forest,validation,2025-11-06,9.0,8.02504107243566
+Product P001,Random Forest,validation,2025-11-07,9.0,8.689298757526055
+Product P001,Random Forest,validation,2025-11-08,4.0,9.688450591863807
+Product P001,Random Forest,validation,2025-11-09,5.0,9.785626827801304
+Product P001,Random Forest,validation,2025-11-10,8.0,8.486003069121226
+Product P001,Random Forest,validation,2025-11-11,7.0,7.957427637712167
+Product P001,Random Forest,validation,2025-11-12,8.0,6.757731680177585
+Product P001,Random Forest,validation,2025-11-13,9.0,8.261212794654334
+Product P001,Random Forest,validation,2025-11-14,4.0,8.745093401968465
+Product P001,Random Forest,validation,2025-11-15,10.0,10.168969297547411
+Product P001,Random Forest,validation,2025-11-16,11.0,9.576938299944871
+Product P001,Random Forest,validation,2025-11-17,10.0,9.124404001946635
+Product P001,Random Forest,validation,2025-11-18,12.0,8.831181565619055
+Product P001,Random Forest,validation,2025-11-19,11.0,6.910387514723438
+Product P001,Random Forest,validation,2025-11-20,8.0,7.996487690710637
+Product P001,Random Forest,validation,2025-11-21,8.0,8.293607824359652
+Product P001,Random Forest,validation,2025-11-22,3.0,9.410696060367925
+Product P001,Random Forest,validation,2025-11-23,9.0,9.163018260737003
+Product P001,Random Forest,validation,2025-11-24,10.0,8.848467925092915
+Product P001,Random Forest,validation,2025-11-25,11.0,8.560186675092915
+Product P001,Random Forest,validation,2025-11-26,3.0,6.914526769109403
+Product P001,Random Forest,validation,2025-11-27,12.0,8.467870498622325
+Product P001,Random Forest,validation,2025-11-28,8.0,8.554894454396281
+Product P001,Random Forest,validation,2025-11-29,13.0,9.731078672547413
+Product P001,Random Forest,validation,2025-11-30,15.0,9.225403212225572
+Product P001,Random Forest,validation,2025-12-01,11.0,8.508675261616041
+Product P001,Random Forest,validation,2025-12-02,11.0,8.364144011616041
+Product P001,Random Forest,validation,2025-12-03,10.0,7.12963093577607
+Product P001,Random Forest,test,2025-12-04,6.0,8.966420470007685
+Product P001,Random Forest,test,2025-12-05,6.0,9.1147997112135
+Product P001,Random Forest,test,2025-12-06,8.0,9.61710988154003
+Product P001,Random Forest,test,2025-12-07,12.0,9.445458843467174
+Product P001,Random Forest,test,2025-12-08,12.0,8.026728752420663
+Product P001,Random Forest,test,2025-12-09,10.0,8.189982685987097
+Product P001,Random Forest,test,2025-12-10,14.0,7.200972042291049
+Product P001,Random Forest,test,2025-12-11,5.0,8.657753633379677
+Product P001,Random Forest,test,2025-12-12,14.0,7.942179962259131
+Product P001,Random Forest,test,2025-12-13,7.0,8.351658976442154
+Product P001,Random Forest,test,2025-12-14,15.0,9.132401340818681
+Product P001,Random Forest,test,2025-12-15,9.0,8.919668442498434
+Product P001,Random Forest,test,2025-12-16,6.0,8.971511391216383
+Product P001,Random Forest,test,2025-12-17,4.0,8.57933004825379
+Product P001,Random Forest,test,2025-12-18,8.0,8.1954255431876
+Product P001,Random Forest,test,2025-12-19,10.0,8.385974447408381
+Product P001,Random Forest,test,2025-12-20,15.0,8.246971952080802
+Product P001,Random Forest,test,2025-12-21,15.0,8.540553717537566
+Product P001,Random Forest,test,2025-12-22,8.0,8.375432983663792
+Product P001,Random Forest,test,2025-12-23,12.0,8.535325174805983
+Product P001,Random Forest,test,2025-12-24,13.0,8.051706491255233
+Product P001,Random Forest,test,2025-12-25,13.0,8.271670131932192
+Product P001,Random Forest,test,2025-12-26,13.0,8.097269090265524
+Product P001,Random Forest,test,2025-12-27,7.0,8.157016594937945
+Product P001,Random Forest,test,2025-12-28,9.0,8.612814269485618
+Product P001,Random Forest,test,2025-12-29,9.0,8.758067588642147
+Product P001,Random Forest,test,2025-12-30,13.0,8.673918924805983
+Product P001,Random Forest,test,2025-12-31,12.0,8.456239770476012
+Product P001,XGBoost,validation,2025-11-06,9.0,8.19087028503418
+Product P001,XGBoost,validation,2025-11-07,9.0,7.569690227508545
+Product P001,XGBoost,validation,2025-11-08,4.0,8.83210563659668
+Product P001,XGBoost,validation,2025-11-09,5.0,9.143965721130371
+Product P001,XGBoost,validation,2025-11-10,8.0,7.896018028259277
+Product P001,XGBoost,validation,2025-11-11,7.0,7.698257923126221
+Product P001,XGBoost,validation,2025-11-12,8.0,6.438380241394043
+Product P001,XGBoost,validation,2025-11-13,9.0,7.569690227508545
+Product P001,XGBoost,validation,2025-11-14,4.0,7.569690227508545
+Product P001,XGBoost,validation,2025-11-15,10.0,9.162821769714355
+Product P001,XGBoost,validation,2025-11-16,11.0,9.272346496582031
+Product P001,XGBoost,validation,2025-11-17,10.0,7.896018028259277
+Product P001,XGBoost,validation,2025-11-18,12.0,7.896018028259277
+Product P001,XGBoost,validation,2025-11-19,11.0,6.704306602478027
+Product P001,XGBoost,validation,2025-11-20,8.0,7.569690227508545
+Product P001,XGBoost,validation,2025-11-21,8.0,7.569690227508545
+Product P001,XGBoost,validation,2025-11-22,3.0,9.291202545166016
+Product P001,XGBoost,validation,2025-11-23,9.0,9.272346496582031
+Product P001,XGBoost,validation,2025-11-24,10.0,7.896018028259277
+Product P001,XGBoost,validation,2025-11-25,11.0,7.896018028259277
+Product P001,XGBoost,validation,2025-11-26,3.0,6.704306602478027
+Product P001,XGBoost,validation,2025-11-27,12.0,7.569690227508545
+Product P001,XGBoost,validation,2025-11-28,8.0,7.569690227508545
+Product P001,XGBoost,validation,2025-11-29,13.0,9.291202545166016
+Product P001,XGBoost,validation,2025-11-30,15.0,9.272346496582031
+Product P001,XGBoost,validation,2025-12-01,11.0,7.896018028259277
+Product P001,XGBoost,validation,2025-12-02,11.0,7.896018028259277
+Product P001,XGBoost,validation,2025-12-03,10.0,6.704306602478027
+Product P001,XGBoost,test,2025-12-04,6.0,9.466216087341309
+Product P001,XGBoost,test,2025-12-05,6.0,9.212991714477539
+Product P001,XGBoost,test,2025-12-06,8.0,8.510262489318848
+Product P001,XGBoost,test,2025-12-07,12.0,10.231184959411621
+Product P001,XGBoost,test,2025-12-08,12.0,9.36923885345459
+Product P001,XGBoost,test,2025-12-09,10.0,8.349784851074219
+Product P001,XGBoost,test,2025-12-10,14.0,7.408840656280518
+Product P001,XGBoost,test,2025-12-11,5.0,8.698529243469238
+Product P001,XGBoost,test,2025-12-12,14.0,8.35520076751709
+Product P001,XGBoost,test,2025-12-13,7.0,8.52904224395752
+Product P001,XGBoost,test,2025-12-14,15.0,10.104575157165527
+Product P001,XGBoost,test,2025-12-15,9.0,9.391656875610352
+Product P001,XGBoost,test,2025-12-16,6.0,8.415043830871582
+Product P001,XGBoost,test,2025-12-17,4.0,7.955163955688477
+Product P001,XGBoost,test,2025-12-18,8.0,8.272310256958008
+Product P001,XGBoost,test,2025-12-19,10.0,8.272310256958008
+Product P001,XGBoost,test,2025-12-20,15.0,8.399820327758789
+Product P001,XGBoost,test,2025-12-21,15.0,8.55146312713623
+Product P001,XGBoost,test,2025-12-22,8.0,8.33209228515625
+Product P001,XGBoost,test,2025-12-23,12.0,8.33209228515625
+Product P001,XGBoost,test,2025-12-24,13.0,7.8722124099731445
+Product P001,XGBoost,test,2025-12-25,13.0,8.272310256958008
+Product P001,XGBoost,test,2025-12-26,13.0,8.272310256958008
+Product P001,XGBoost,test,2025-12-27,7.0,8.399820327758789
+Product P001,XGBoost,test,2025-12-28,9.0,8.606454849243164
+Product P001,XGBoost,test,2025-12-29,9.0,8.33209228515625
+Product P001,XGBoost,test,2025-12-30,13.0,8.33209228515625
+Product P001,XGBoost,test,2025-12-31,12.0,7.8722124099731445
+Aggregate observed quantity,Weekly seasonal naive,validation,2025-11-06,78.0,78.0
+Aggregate observed quantity,Weekly seasonal naive,validation,2025-11-07,74.0,80.0
+Aggregate observed quantity,Weekly seasonal naive,validation,2025-11-08,81.0,97.0
+Aggregate observed quantity,Weekly seasonal naive,validation,2025-11-09,94.0,99.0
+Aggregate observed quantity,Weekly seasonal naive,validation,2025-11-10,79.0,63.0
+Aggregate observed quantity,Weekly seasonal naive,validation,2025-11-11,86.0,77.0
+Aggregate observed quantity,Weekly seasonal naive,validation,2025-11-12,84.0,85.0
+Aggregate observed quantity,Weekly seasonal naive,validation,2025-11-13,78.0,78.0
+Aggregate observed quantity,Weekly seasonal naive,validation,2025-11-14,58.0,80.0
+Aggregate observed quantity,Weekly seasonal naive,validation,2025-11-15,98.0,97.0
+Aggregate observed quantity,Weekly seasonal naive,validation,2025-11-16,130.0,99.0
+Aggregate observed quantity,Weekly seasonal naive,validation,2025-11-17,103.0,63.0
+Aggregate observed quantity,Weekly seasonal naive,validation,2025-11-18,88.0,77.0
+Aggregate observed quantity,Weekly seasonal naive,validation,2025-11-19,90.0,85.0
+Aggregate observed quantity,Weekly seasonal naive,validation,2025-11-20,85.0,78.0
+Aggregate observed quantity,Weekly seasonal naive,validation,2025-11-21,85.0,80.0
+Aggregate observed quantity,Weekly seasonal naive,validation,2025-11-22,112.0,97.0
+Aggregate observed quantity,Weekly seasonal naive,validation,2025-11-23,103.0,99.0
+Aggregate observed quantity,Weekly seasonal naive,validation,2025-11-24,73.0,63.0
+Aggregate observed quantity,Weekly seasonal naive,validation,2025-11-25,87.0,77.0
+Aggregate observed quantity,Weekly seasonal naive,validation,2025-11-26,77.0,85.0
+Aggregate observed quantity,Weekly seasonal naive,validation,2025-11-27,88.0,78.0
+Aggregate observed quantity,Weekly seasonal naive,validation,2025-11-28,78.0,80.0
+Aggregate observed quantity,Weekly seasonal naive,validation,2025-11-29,105.0,97.0
+Aggregate observed quantity,Weekly seasonal naive,validation,2025-11-30,114.0,99.0
+Aggregate observed quantity,Weekly seasonal naive,validation,2025-12-01,85.0,63.0
+Aggregate observed quantity,Weekly seasonal naive,validation,2025-12-02,100.0,77.0
+Aggregate observed quantity,Weekly seasonal naive,validation,2025-12-03,84.0,85.0
+Aggregate observed quantity,Weekly seasonal naive,test,2025-12-04,72.0,88.0
+Aggregate observed quantity,Weekly seasonal naive,test,2025-12-05,84.0,78.0
+Aggregate observed quantity,Weekly seasonal naive,test,2025-12-06,105.0,105.0
+Aggregate observed quantity,Weekly seasonal naive,test,2025-12-07,109.0,114.0
+Aggregate observed quantity,Weekly seasonal naive,test,2025-12-08,88.0,85.0
+Aggregate observed quantity,Weekly seasonal naive,test,2025-12-09,85.0,100.0
+Aggregate observed quantity,Weekly seasonal naive,test,2025-12-10,90.0,84.0
+Aggregate observed quantity,Weekly seasonal naive,test,2025-12-11,86.0,88.0
+Aggregate observed quantity,Weekly seasonal naive,test,2025-12-12,91.0,78.0
+Aggregate observed quantity,Weekly seasonal naive,test,2025-12-13,108.0,105.0
+Aggregate observed quantity,Weekly seasonal naive,test,2025-12-14,111.0,114.0
+Aggregate observed quantity,Weekly seasonal naive,test,2025-12-15,112.0,85.0
+Aggregate observed quantity,Weekly seasonal naive,test,2025-12-16,103.0,100.0
+Aggregate observed quantity,Weekly seasonal naive,test,2025-12-17,95.0,84.0
+Aggregate observed quantity,Weekly seasonal naive,test,2025-12-18,99.0,88.0
+Aggregate observed quantity,Weekly seasonal naive,test,2025-12-19,95.0,78.0
+Aggregate observed quantity,Weekly seasonal naive,test,2025-12-20,125.0,105.0
+Aggregate observed quantity,Weekly seasonal naive,test,2025-12-21,123.0,114.0
+Aggregate observed quantity,Weekly seasonal naive,test,2025-12-22,85.0,85.0
+Aggregate observed quantity,Weekly seasonal naive,test,2025-12-23,94.0,100.0
+Aggregate observed quantity,Weekly seasonal naive,test,2025-12-24,87.0,84.0
+Aggregate observed quantity,Weekly seasonal naive,test,2025-12-25,99.0,88.0
+Aggregate observed quantity,Weekly seasonal naive,test,2025-12-26,102.0,78.0
+Aggregate observed quantity,Weekly seasonal naive,test,2025-12-27,111.0,105.0
+Aggregate observed quantity,Weekly seasonal naive,test,2025-12-28,106.0,114.0
+Aggregate observed quantity,Weekly seasonal naive,test,2025-12-29,99.0,85.0
+Aggregate observed quantity,Weekly seasonal naive,test,2025-12-30,94.0,100.0
+Aggregate observed quantity,Weekly seasonal naive,test,2025-12-31,109.0,84.0
+Aggregate observed quantity,Linear Regression,validation,2025-11-06,78.0,88.46550029180565
+Aggregate observed quantity,Linear Regression,validation,2025-11-07,74.0,97.6075339960897
+Aggregate observed quantity,Linear Regression,validation,2025-11-08,81.0,107.73465254566304
+Aggregate observed quantity,Linear Regression,validation,2025-11-09,94.0,107.82220135994783
+Aggregate observed quantity,Linear Regression,validation,2025-11-10,79.0,91.20483524559953
+Aggregate observed quantity,Linear Regression,validation,2025-11-11,86.0,83.60519922070908
+Aggregate observed quantity,Linear Regression,validation,2025-11-12,84.0,81.89592679992708
+Aggregate observed quantity,Linear Regression,validation,2025-11-13,78.0,85.98499303767645
+Aggregate observed quantity,Linear Regression,validation,2025-11-14,58.0,94.65317687657901
+Aggregate observed quantity,Linear Regression,validation,2025-11-15,98.0,104.28469998817954
+Aggregate observed quantity,Linear Regression,validation,2025-11-16,130.0,104.16202429184268
+Aggregate observed quantity,Linear Regression,validation,2025-11-17,103.0,89.16102753316397
+Aggregate observed quantity,Linear Regression,validation,2025-11-18,88.0,85.96713454256297
+Aggregate observed quantity,Linear Regression,validation,2025-11-19,90.0,86.74239282165237
+Aggregate observed quantity,Linear Regression,validation,2025-11-20,85.0,91.38338648132122
+Aggregate observed quantity,Linear Regression,validation,2025-11-21,85.0,99.988473032033
+Aggregate observed quantity,Linear Regression,validation,2025-11-22,112.0,107.85414798532815
+Aggregate observed quantity,Linear Regression,validation,2025-11-23,103.0,108.09920399890042
+Aggregate observed quantity,Linear Regression,validation,2025-11-24,73.0,97.76037414288518
+Aggregate observed quantity,Linear Regression,validation,2025-11-25,87.0,89.05731828651228
+Aggregate observed quantity,Linear Regression,validation,2025-11-26,77.0,86.834552804914
+Aggregate observed quantity,Linear Regression,validation,2025-11-27,88.0,92.19542780247329
+Aggregate observed quantity,Linear Regression,validation,2025-11-28,78.0,101.74352736142183
+Aggregate observed quantity,Linear Regression,validation,2025-11-29,105.0,109.31299467108495
+Aggregate observed quantity,Linear Regression,validation,2025-11-30,114.0,108.81864286758028
+Aggregate observed quantity,Linear Regression,validation,2025-12-01,85.0,107.89033283452366
+Aggregate observed quantity,Linear Regression,validation,2025-12-02,100.0,101.4276392149582
+Aggregate observed quantity,Linear Regression,validation,2025-12-03,84.0,98.93258580521263
+Aggregate observed quantity,Linear Regression,test,2025-12-04,72.0,93.48571342759244
+Aggregate observed quantity,Linear Regression,test,2025-12-05,84.0,97.23914082051192
+Aggregate observed quantity,Linear Regression,test,2025-12-06,105.0,109.82147755007352
+Aggregate observed quantity,Linear Regression,test,2025-12-07,109.0,112.12216430358944
+Aggregate observed quantity,Linear Regression,test,2025-12-08,88.0,95.05902726211514
+Aggregate observed quantity,Linear Regression,test,2025-12-09,85.0,93.76610038433839
+Aggregate observed quantity,Linear Regression,test,2025-12-10,90.0,87.88297951824214
+Aggregate observed quantity,Linear Regression,test,2025-12-11,86.0,94.20178253653145
+Aggregate observed quantity,Linear Regression,test,2025-12-12,91.0,99.12282185115421
+Aggregate observed quantity,Linear Regression,test,2025-12-13,108.0,111.44034968652493
+Aggregate observed quantity,Linear Regression,test,2025-12-14,111.0,114.53121387527898
+Aggregate observed quantity,Linear Regression,test,2025-12-15,112.0,101.86845822721816
+Aggregate observed quantity,Linear Regression,test,2025-12-16,103.0,98.1265041420832
+Aggregate observed quantity,Linear Regression,test,2025-12-17,95.0,92.24177204408302
+Aggregate observed quantity,Linear Regression,test,2025-12-18,99.0,97.34870051219545
+Aggregate observed quantity,Linear Regression,test,2025-12-19,95.0,104.46956737058699
+Aggregate observed quantity,Linear Regression,test,2025-12-20,125.0,113.28634431221573
+Aggregate observed quantity,Linear Regression,test,2025-12-21,123.0,114.72583058583459
+Aggregate observed quantity,Linear Regression,test,2025-12-22,85.0,104.4878584980487
+Aggregate observed quantity,Linear Regression,test,2025-12-23,94.0,97.47025833475435
+Aggregate observed quantity,Linear Regression,test,2025-12-24,87.0,93.30403937121734
+Aggregate observed quantity,Linear Regression,test,2025-12-25,99.0,98.26808285463338
+Aggregate observed quantity,Linear Regression,test,2025-12-26,102.0,106.42737785556426
+Aggregate observed quantity,Linear Regression,test,2025-12-27,111.0,114.81325761078287
+Aggregate observed quantity,Linear Regression,test,2025-12-28,106.0,115.89162122918617
+Aggregate observed quantity,Linear Regression,test,2025-12-29,99.0,107.17383282659918
+Aggregate observed quantity,Linear Regression,test,2025-12-30,94.0,99.15360643168572
+Aggregate observed quantity,Linear Regression,test,2025-12-31,109.0,94.79773975098858
+Aggregate observed quantity,Random Forest,validation,2025-11-06,78.0,81.21560786495887
+Aggregate observed quantity,Random Forest,validation,2025-11-07,74.0,80.51677010906688
+Aggregate observed quantity,Random Forest,validation,2025-11-08,81.0,95.96826605601397
+Aggregate observed quantity,Random Forest,validation,2025-11-09,94.0,98.8672079129901
+Aggregate observed quantity,Random Forest,validation,2025-11-10,79.0,80.59243369641656
+Aggregate observed quantity,Random Forest,validation,2025-11-11,86.0,79.30746013937934
+Aggregate observed quantity,Random Forest,validation,2025-11-12,84.0,79.10403585619683
+Aggregate observed quantity,Random Forest,validation,2025-11-13,78.0,79.88805405916034
+Aggregate observed quantity,Random Forest,validation,2025-11-14,58.0,79.9548870423536
+Aggregate observed quantity,Random Forest,validation,2025-11-15,98.0,97.8068978461743
+Aggregate observed quantity,Random Forest,validation,2025-11-16,130.0,96.18891489980811
+Aggregate observed quantity,Random Forest,validation,2025-11-17,103.0,81.95926303383477
+Aggregate observed quantity,Random Forest,validation,2025-11-18,88.0,78.52339320428807
+Aggregate observed quantity,Random Forest,validation,2025-11-19,90.0,77.57116145807655
+Aggregate observed quantity,Random Forest,validation,2025-11-20,85.0,77.98089924345697
+Aggregate observed quantity,Random Forest,validation,2025-11-21,85.0,78.04773222665025
+Aggregate observed quantity,Random Forest,validation,2025-11-22,112.0,97.32067487251314
+Aggregate observed quantity,Random Forest,validation,2025-11-23,103.0,96.24574557952617
+Aggregate observed quantity,Random Forest,validation,2025-11-24,73.0,78.23318266783987
+Aggregate observed quantity,Random Forest,validation,2025-11-25,87.0,78.56991104336515
+Aggregate observed quantity,Random Forest,validation,2025-11-26,77.0,78.98904286927622
+Aggregate observed quantity,Random Forest,validation,2025-11-27,88.0,78.86923872537669
+Aggregate observed quantity,Random Forest,validation,2025-11-28,78.0,78.78434473488574
+Aggregate observed quantity,Random Forest,validation,2025-11-29,105.0,95.64017321271461
+Aggregate observed quantity,Random Forest,validation,2025-11-30,114.0,97.21645872055181
+Aggregate observed quantity,Random Forest,validation,2025-12-01,85.0,78.77407237708896
+Aggregate observed quantity,Random Forest,validation,2025-12-02,100.0,77.909147416375
+Aggregate observed quantity,Random Forest,validation,2025-12-03,84.0,77.57010948305785
+Aggregate observed quantity,Random Forest,test,2025-12-04,72.0,84.52174340716748
+Aggregate observed quantity,Random Forest,test,2025-12-05,84.0,85.09932238315312
+Aggregate observed quantity,Random Forest,test,2025-12-06,105.0,103.39853069651932
+Aggregate observed quantity,Random Forest,test,2025-12-07,109.0,103.2816142796029
+Aggregate observed quantity,Random Forest,test,2025-12-08,88.0,84.82588767598517
+Aggregate observed quantity,Random Forest,test,2025-12-09,85.0,83.5576301012578
+Aggregate observed quantity,Random Forest,test,2025-12-10,90.0,84.5967794021004
+Aggregate observed quantity,Random Forest,test,2025-12-11,86.0,84.58746076934423
+Aggregate observed quantity,Random Forest,test,2025-12-12,91.0,83.85616892408241
+Aggregate observed quantity,Random Forest,test,2025-12-13,108.0,100.55444987053362
+Aggregate observed quantity,Random Forest,test,2025-12-14,111.0,102.30160454192405
+Aggregate observed quantity,Random Forest,test,2025-12-15,112.0,83.2076306075328
+Aggregate observed quantity,Random Forest,test,2025-12-16,103.0,82.74971567214804
+Aggregate observed quantity,Random Forest,test,2025-12-17,95.0,82.63315777169537
+Aggregate observed quantity,Random Forest,test,2025-12-18,99.0,82.63315777169537
+Aggregate observed quantity,Random Forest,test,2025-12-19,95.0,82.4515768914097
+Aggregate observed quantity,Random Forest,test,2025-12-20,125.0,99.78963916355241
+Aggregate observed quantity,Random Forest,test,2025-12-21,123.0,101.37335297578186
+Aggregate observed quantity,Random Forest,test,2025-12-22,85.0,83.2076306075328
+Aggregate observed quantity,Random Forest,test,2025-12-23,94.0,83.37400175843779
+Aggregate observed quantity,Random Forest,test,2025-12-24,87.0,82.63315777169537
+Aggregate observed quantity,Random Forest,test,2025-12-25,99.0,82.63315777169537
+Aggregate observed quantity,Random Forest,test,2025-12-26,102.0,82.0091940789097
+Aggregate observed quantity,Random Forest,test,2025-12-27,111.0,99.30020914912241
+Aggregate observed quantity,Random Forest,test,2025-12-28,106.0,101.01777712801851
+Aggregate observed quantity,Random Forest,test,2025-12-29,99.0,83.2076306075328
+Aggregate observed quantity,Random Forest,test,2025-12-30,94.0,83.37400175843779
+Aggregate observed quantity,Random Forest,test,2025-12-31,109.0,82.63315777169537
+Aggregate observed quantity,XGBoost,validation,2025-11-06,78.0,79.76839447021484
+Aggregate observed quantity,XGBoost,validation,2025-11-07,74.0,79.55828094482422
+Aggregate observed quantity,XGBoost,validation,2025-11-08,81.0,102.60563659667969
+Aggregate observed quantity,XGBoost,validation,2025-11-09,94.0,98.49853515625
+Aggregate observed quantity,XGBoost,validation,2025-11-10,79.0,80.01026153564453
+Aggregate observed quantity,XGBoost,validation,2025-11-11,86.0,78.54792785644531
+Aggregate observed quantity,XGBoost,validation,2025-11-12,84.0,79.55828094482422
+Aggregate observed quantity,XGBoost,validation,2025-11-13,78.0,78.54792785644531
+Aggregate observed quantity,XGBoost,validation,2025-11-14,58.0,78.54792785644531
+Aggregate observed quantity,XGBoost,validation,2025-11-15,98.0,101.39990234375
+Aggregate observed quantity,XGBoost,validation,2025-11-16,130.0,97.6308822631836
+Aggregate observed quantity,XGBoost,validation,2025-11-17,103.0,81.43998718261719
+Aggregate observed quantity,XGBoost,validation,2025-11-18,88.0,77.80973052978516
+Aggregate observed quantity,XGBoost,validation,2025-11-19,90.0,78.17291259765625
+Aggregate observed quantity,XGBoost,validation,2025-11-20,85.0,78.17291259765625
+Aggregate observed quantity,XGBoost,validation,2025-11-21,85.0,78.17291259765625
+Aggregate observed quantity,XGBoost,validation,2025-11-22,112.0,104.5030746459961
+Aggregate observed quantity,XGBoost,validation,2025-11-23,103.0,98.38017272949219
+Aggregate observed quantity,XGBoost,validation,2025-11-24,73.0,80.15428161621094
+Aggregate observed quantity,XGBoost,validation,2025-11-25,87.0,78.17291259765625
+Aggregate observed quantity,XGBoost,validation,2025-11-26,77.0,78.17291259765625
+Aggregate observed quantity,XGBoost,validation,2025-11-27,88.0,78.17291259765625
+Aggregate observed quantity,XGBoost,validation,2025-11-28,78.0,78.17291259765625
+Aggregate observed quantity,XGBoost,validation,2025-11-29,105.0,103.50782012939453
+Aggregate observed quantity,XGBoost,validation,2025-11-30,114.0,98.93734741210938
+Aggregate observed quantity,XGBoost,validation,2025-12-01,85.0,80.71145629882812
+Aggregate observed quantity,XGBoost,validation,2025-12-02,100.0,78.54792785644531
+Aggregate observed quantity,XGBoost,validation,2025-12-03,84.0,78.54792785644531
+Aggregate observed quantity,XGBoost,test,2025-12-04,72.0,83.97000885009766
+Aggregate observed quantity,XGBoost,test,2025-12-05,84.0,83.97000885009766
+Aggregate observed quantity,XGBoost,test,2025-12-06,105.0,106.11943054199219
+Aggregate observed quantity,XGBoost,test,2025-12-07,109.0,105.68319702148438
+Aggregate observed quantity,XGBoost,test,2025-12-08,88.0,84.34642028808594
+Aggregate observed quantity,XGBoost,test,2025-12-09,85.0,83.97000885009766
+Aggregate observed quantity,XGBoost,test,2025-12-10,90.0,83.54571533203125
+Aggregate observed quantity,XGBoost,test,2025-12-11,86.0,84.17919158935547
+Aggregate observed quantity,XGBoost,test,2025-12-12,91.0,83.54571533203125
+Aggregate observed quantity,XGBoost,test,2025-12-13,108.0,104.92284393310547
+Aggregate observed quantity,XGBoost,test,2025-12-14,111.0,105.18698120117188
+Aggregate observed quantity,XGBoost,test,2025-12-15,112.0,82.9201431274414
+Aggregate observed quantity,XGBoost,test,2025-12-16,103.0,84.06309509277344
+Aggregate observed quantity,XGBoost,test,2025-12-17,95.0,85.75868225097656
+Aggregate observed quantity,XGBoost,test,2025-12-18,99.0,86.04862976074219
+Aggregate observed quantity,XGBoost,test,2025-12-19,95.0,87.21662902832031
+Aggregate observed quantity,XGBoost,test,2025-12-20,125.0,109.00120544433594
+Aggregate observed quantity,XGBoost,test,2025-12-21,123.0,106.95423889160156
+Aggregate observed quantity,XGBoost,test,2025-12-22,85.0,87.20271301269531
+Aggregate observed quantity,XGBoost,test,2025-12-23,94.0,84.35304260253906
+Aggregate observed quantity,XGBoost,test,2025-12-24,87.0,84.06309509277344
+Aggregate observed quantity,XGBoost,test,2025-12-25,99.0,84.06309509277344
+Aggregate observed quantity,XGBoost,test,2025-12-26,102.0,84.06309509277344
+Aggregate observed quantity,XGBoost,test,2025-12-27,111.0,109.95719909667969
+Aggregate observed quantity,XGBoost,test,2025-12-28,106.0,105.67410278320312
+Aggregate observed quantity,XGBoost,test,2025-12-29,99.0,83.03623962402344
+Aggregate observed quantity,XGBoost,test,2025-12-30,94.0,84.17919158935547
+Aggregate observed quantity,XGBoost,test,2025-12-31,109.0,84.17919158935547

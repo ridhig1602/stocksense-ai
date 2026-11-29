@@ -1,0 +1,32 @@
+# PRIVATE LOCAL PREVIEW ONLY. Do not remove the loopback bindings.
+services:
+  api:
+    build:
+      context: .
+      dockerfile: deploy/Dockerfile.api
+    environment:
+      STOCKSENSE_ENVIRONMENT: local
+      STOCKSENSE_DATA_DIR: /var/lib/stocksense
+      STOCKSENSE_CORS_ORIGINS: '["http://localhost:3000","http://127.0.0.1:3000"]'
+    ports:
+      - "127.0.0.1:8000:8000"
+    volumes:
+      - stocksense-data:/var/lib/stocksense
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/api/v1/health', timeout=3)"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+  web:
+    build:
+      context: .
+      dockerfile: deploy/Dockerfile.web
+      args:
+        NEXT_PUBLIC_API_URL: http://127.0.0.1:8000
+    ports:
+      - "127.0.0.1:3000:3000"
+    depends_on:
+      api:
+        condition: service_healthy
+volumes:
+  stocksense-data:

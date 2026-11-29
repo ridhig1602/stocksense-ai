@@ -1,0 +1,295 @@
+{
+  "checked_at": "2026-11-29T23:36:58.909Z",
+  "frontend": "Next.js production server",
+  "views": [
+    {
+      "route": "/",
+      "size": "desktop",
+      "theme": "dark",
+      "width": 1440,
+      "scroll": 1440
+    },
+    {
+      "route": "workspace",
+      "size": "desktop",
+      "theme": "dark",
+      "width": 1440,
+      "scroll": 1440
+    },
+    {
+      "route": "workspace/data",
+      "size": "desktop",
+      "theme": "dark",
+      "width": 1440,
+      "scroll": 1440
+    },
+    {
+      "route": "workspace/analytics",
+      "size": "desktop",
+      "theme": "dark",
+      "width": 1440,
+      "scroll": 1440
+    },
+    {
+      "route": "workspace/laboratory",
+      "size": "desktop",
+      "theme": "dark",
+      "width": 1440,
+      "scroll": 1440
+    },
+    {
+      "route": "workspace/forecasts",
+      "size": "desktop",
+      "theme": "dark",
+      "width": 1440,
+      "scroll": 1440
+    },
+    {
+      "route": "workspace/inventory",
+      "size": "desktop",
+      "theme": "dark",
+      "width": 1440,
+      "scroll": 1440
+    },
+    {
+      "route": "workspace/scenarios",
+      "size": "desktop",
+      "theme": "dark",
+      "width": 1440,
+      "scroll": 1440
+    },
+    {
+      "route": "workspace/copilot",
+      "size": "desktop",
+      "theme": "dark",
+      "width": 1440,
+      "scroll": 1440
+    },
+    {
+      "route": "workspace/reports",
+      "size": "desktop",
+      "theme": "dark",
+      "width": 1440,
+      "scroll": 1440
+    },
+    {
+      "route": "/",
+      "size": "desktop",
+      "theme": "light",
+      "width": 1440,
+      "scroll": 1440
+    },
+    {
+      "route": "workspace",
+      "size": "desktop",
+      "theme": "light",
+      "width": 1440,
+      "scroll": 1440
+    },
+    {
+      "route": "workspace/data",
+      "size": "desktop",
+      "theme": "light",
+      "width": 1440,
+      "scroll": 1440
+    },
+    {
+      "route": "workspace/analytics",
+      "size": "desktop",
+      "theme": "light",
+      "width": 1440,
+      "scroll": 1440
+    },
+    {
+      "route": "workspace/laboratory",
+      "size": "desktop",
+      "theme": "light",
+      "width": 1440,
+      "scroll": 1440
+    },
+    {
+      "route": "workspace/forecasts",
+      "size": "desktop",
+      "theme": "light",
+      "width": 1440,
+      "scroll": 1440
+    },
+    {
+      "route": "workspace/inventory",
+      "size": "desktop",
+      "theme": "light",
+      "width": 1440,
+      "scroll": 1440
+    },
+    {
+      "route": "workspace/scenarios",
+      "size": "desktop",
+      "theme": "light",
+      "width": 1440,
+      "scroll": 1440
+    },
+    {
+      "route": "workspace/copilot",
+      "size": "desktop",
+      "theme": "light",
+      "width": 1440,
+      "scroll": 1440
+    },
+    {
+      "route": "workspace/reports",
+      "size": "desktop",
+      "theme": "light",
+      "width": 1440,
+      "scroll": 1440
+    },
+    {
+      "route": "/",
+      "size": "mobile",
+      "theme": "dark",
+      "width": 390,
+      "scroll": 390
+    },
+    {
+      "route": "workspace",
+      "size": "mobile",
+      "theme": "dark",
+      "width": 390,
+      "scroll": 390
+    },
+    {
+      "route": "workspace/data",
+      "size": "mobile",
+      "theme": "dark",
+      "width": 390,
+      "scroll": 390
+    },
+    {
+      "route": "workspace/analytics",
+      "size": "mobile",
+      "theme": "dark",
+      "width": 390,
+      "scroll": 390
+    },
+    {
+      "route": "workspace/laboratory",
+      "size": "mobile",
+      "theme": "dark",
+      "width": 390,
+      "scroll": 390
+    },
+    {
+      "route": "workspace/forecasts",
+      "size": "mobile",
+      "theme": "dark",
+      "width": 390,
+      "scroll": 390
+    },
+    {
+      "route": "workspace/inventory",
+      "size": "mobile",
+      "theme": "dark",
+      "width": 390,
+      "scroll": 390
+    },
+    {
+      "route": "workspace/scenarios",
+      "size": "mobile",
+      "theme": "dark",
+      "width": 390,
+      "scroll": 390
+    },
+    {
+      "route": "workspace/copilot",
+      "size": "mobile",
+      "theme": "dark",
+      "width": 390,
+      "scroll": 390
+    },
+    {
+      "route": "workspace/reports",
+      "size": "mobile",
+      "theme": "dark",
+      "width": 390,
+      "scroll": 390
+    },
+    {
+      "route": "/",
+      "size": "mobile",
+      "theme": "light",
+      "width": 390,
+      "scroll": 390
+    },
+    {
+      "route": "workspace",
+      "size": "mobile",
+      "theme": "light",
+      "width": 390,
+      "scroll": 390
+    },
+    {
+      "route": "workspace/data",
+      "size": "mobile",
+      "theme": "light",
+      "width": 390,
+      "scroll": 390
+    },
+    {
+      "route": "workspace/analytics",
+      "size": "mobile",
+      "theme": "light",
+      "width": 390,
+      "scroll": 390
+    },
+    {
+      "route": "workspace/laboratory",
+      "size": "mobile",
+      "theme": "light",
+      "width": 390,
+      "scroll": 390
+    },
+    {
+      "route": "workspace/forecasts",
+      "size": "mobile",
+      "theme": "light",
+      "width": 390,
+      "scroll": 390
+    },
+    {
+      "route": "workspace/inventory",
+      "size": "mobile",
+      "theme": "light",
+      "width": 390,
+      "scroll": 390
+    },
+    {
+      "route": "workspace/scenarios",
+      "size": "mobile",
+      "theme": "light",
+      "width": 390,
+      "scroll": 390
+    },
+    {
+      "route": "workspace/copilot",
+      "size": "mobile",
+      "theme": "light",
+      "width": 390,
+      "scroll": 390
+    },
+    {
+      "route": "workspace/reports",
+      "size": "mobile",
+      "theme": "light",
+      "width": 390,
+      "scroll": 390
+    }
+  ],
+  "captures": [
+    "landing-desktop-dark.png",
+    "laboratory-desktop-dark.png",
+    "forecast-desktop-dark.png",
+    "data-studio-desktop-light.png",
+    "analytics-desktop-light.png",
+    "inventory-mobile-light.png"
+  ],
+  "pageErrors": []
+}

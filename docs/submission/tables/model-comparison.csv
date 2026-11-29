@@ -1,0 +1,9 @@
+target,selected,model,validation_mae,validation_rmse,validation_r2,validation_mape_percent,validation_mape_rows,validation_wape_percent,test_mae,test_rmse,test_r2,test_mape_percent,test_mape_rows,test_wape_percent
+Product P001,False,Weekly seasonal naive,3.1786,3.6499,-0.5498,45.4322,28,35.743,3.3214,3.9234,-0.4362,42.747,28,32.6316
+Product P001,False,Linear Regression,2.4508,3.3603,-0.3136,47.4156,28,27.5595,2.95,3.2893,-0.0095,36.3166,28,28.9828
+Product P001,True,Random Forest,2.3271,3.0099,-0.054,37.8577,28,26.1687,3.2321,3.8493,-0.3825,32.8961,28,31.7539
+Product P001,False,XGBoost,2.5638,3.0976,-0.1163,38.4819,28,28.8293,3.116,3.715,-0.2877,31.6735,28,30.6137
+Aggregate observed quantity,False,Weekly seasonal naive,10.8214,14.4333,0.0174,12.019,28,12.1346,9.75,12.2868,-0.0294,9.8419,28,9.8663
+Aggregate observed quantity,False,Linear Regression,11.8277,15.1784,-0.0867,14.4893,28,13.263,7.4441,8.9639,0.4521,7.9097,28,7.5329
+Aggregate observed quantity,False,Random Forest,9.4787,12.2039,0.2975,10.4046,28,10.6289,11.2655,13.8374,-0.3057,11.0046,28,11.3998
+Aggregate observed quantity,True,XGBoost,8.8375,11.8367,0.3391,9.798,28,9.9099,9.1218,11.9,0.0343,9.0139,28,9.2306

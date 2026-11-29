@@ -1,0 +1,850 @@
+{
+  "provenance": {
+    "name": "Synthetic commerce demonstration",
+    "synthetic": true,
+    "sha256": "ab8ee839aa76c1db938d28f39f899974d6ed03bbd070af0541c69aba7d0c1ee2"
+  },
+  "forecast": {
+    "product": "P001",
+    "model": "Trailing 28-day mean",
+    "horizon": 30,
+    "history_start": "2025-01-01",
+    "as_of": "2025-12-31",
+    "observations": 365,
+    "omitted_observed_days": 0,
+    "splits": {
+      "train": 309,
+      "validation": 28,
+      "test": 28,
+      "train_end": "2025-11-05",
+      "validation_end": "2025-12-03"
+    },
+    "comparison": [
+      {
+        "model": "Weekly seasonal naive",
+        "validation_mae": 3.1786,
+        "validation_rmse": 3.6499,
+        "validation_wape_percent": 35.743,
+        "test_mae": 3.3214,
+        "test_rmse": 3.9234,
+        "test_wape_percent": 32.6316
+      },
+      {
+        "model": "Trailing 28-day mean",
+        "validation_mae": 2.5459,
+        "validation_rmse": 3.1094,
+        "validation_wape_percent": 28.6288,
+        "test_mae": 2.9949,
+        "test_rmse": 3.5173,
+        "test_wape_percent": 29.4236
+      },
+      {
+        "model": "Ridge trend + weekday",
+        "validation_mae": 2.7824,
+        "validation_rmse": 3.288,
+        "validation_wape_percent": 31.2886,
+        "test_mae": 3.4381,
+        "test_rmse": 4.0975,
+        "test_wape_percent": 33.7777
+      }
+    ],
+    "test_metrics": {
+      "mae": 2.9949,
+      "rmse": 3.5173,
+      "wape_percent": 29.4236
+    },
+    "evaluation": [
+      {
+        "date": "2025-12-04",
+        "actual": 6.0,
+        "predicted": 8.8929
+      },
+      {
+        "date": "2025-12-05",
+        "actual": 6.0,
+        "predicted": 8.8929
+      },
+      {
+        "date": "2025-12-06",
+        "actual": 8.0,
+        "predicted": 8.8929
+      },
+      {
+        "date": "2025-12-07",
+        "actual": 12.0,
+        "predicted": 8.8929
+      },
+      {
+        "date": "2025-12-08",
+        "actual": 12.0,
+        "predicted": 8.8929
+      },
+      {
+        "date": "2025-12-09",
+        "actual": 10.0,
+        "predicted": 8.8929
+      },
+      {
+        "date": "2025-12-10",
+        "actual": 14.0,
+        "predicted": 8.8929
+      },
+      {
+        "date": "2025-12-11",
+        "actual": 5.0,
+        "predicted": 8.8929
+      },
+      {
+        "date": "2025-12-12",
+        "actual": 14.0,
+        "predicted": 8.8929
+      },
+      {
+        "date": "2025-12-13",
+        "actual": 7.0,
+        "predicted": 8.8929
+      },
+      {
+        "date": "2025-12-14",
+        "actual": 15.0,
+        "predicted": 8.8929
+      },
+      {
+        "date": "2025-12-15",
+        "actual": 9.0,
+        "predicted": 8.8929
+      },
+      {
+        "date": "2025-12-16",
+        "actual": 6.0,
+        "predicted": 8.8929
+      },
+      {
+        "date": "2025-12-17",
+        "actual": 4.0,
+        "predicted": 8.8929
+      },
+      {
+        "date": "2025-12-18",
+        "actual": 8.0,
+        "predicted": 8.8929
+      },
+      {
+        "date": "2025-12-19",
+        "actual": 10.0,
+        "predicted": 8.8929
+      },
+      {
+        "date": "2025-12-20",
+        "actual": 15.0,
+        "predicted": 8.8929
+      },
+      {
+        "date": "2025-12-21",
+        "actual": 15.0,
+        "predicted": 8.8929
+      },
+      {
+        "date": "2025-12-22",
+        "actual": 8.0,
+        "predicted": 8.8929
+      },
+      {
+        "date": "2025-12-23",
+        "actual": 12.0,
+        "predicted": 8.8929
+      },
+      {
+        "date": "2025-12-24",
+        "actual": 13.0,
+        "predicted": 8.8929
+      },
+      {
+        "date": "2025-12-25",
+        "actual": 13.0,
+        "predicted": 8.8929
+      },
+      {
+        "date": "2025-12-26",
+        "actual": 13.0,
+        "predicted": 8.8929
+      },
+      {
+        "date": "2025-12-27",
+        "actual": 7.0,
+        "predicted": 8.8929
+      },
+      {
+        "date": "2025-12-28",
+        "actual": 9.0,
+        "predicted": 8.8929
+      },
+      {
+        "date": "2025-12-29",
+        "actual": 9.0,
+        "predicted": 8.8929
+      },
+      {
+        "date": "2025-12-30",
+        "actual": 13.0,
+        "predicted": 8.8929
+      },
+      {
+        "date": "2025-12-31",
+        "actual": 12.0,
+        "predicted": 8.8929
+      }
+    ],
+    "history": [
+      {
+        "date": "2025-10-03",
+        "actual": 4.0
+      },
+      {
+        "date": "2025-10-04",
+        "actual": 10.0
+      },
+      {
+        "date": "2025-10-05",
+        "actual": 12.0
+      },
+      {
+        "date": "2025-10-06",
+        "actual": 10.0
+      },
+      {
+        "date": "2025-10-07",
+        "actual": 9.0
+      },
+      {
+        "date": "2025-10-08",
+        "actual": 5.0
+      },
+      {
+        "date": "2025-10-09",
+        "actual": 9.0
+      },
+      {
+        "date": "2025-10-10",
+        "actual": 5.0
+      },
+      {
+        "date": "2025-10-11",
+        "actual": 15.0
+      },
+      {
+        "date": "2025-10-12",
+        "actual": 3.0
+      },
+      {
+        "date": "2025-10-13",
+        "actual": 12.0
+      },
+      {
+        "date": "2025-10-14",
+        "actual": 13.0
+      },
+      {
+        "date": "2025-10-15",
+        "actual": 0.0
+      },
+      {
+        "date": "2025-10-16",
+        "actual": 10.0
+      },
+      {
+        "date": "2025-10-17",
+        "actual": 5.0
+      },
+      {
+        "date": "2025-10-18",
+        "actual": 8.0
+      },
+      {
+        "date": "2025-10-19",
+        "actual": 12.0
+      },
+      {
+        "date": "2025-10-20",
+        "actual": 8.0
+      },
+      {
+        "date": "2025-10-21",
+        "actual": 7.0
+      },
+      {
+        "date": "2025-10-22",
+        "actual": 1.0
+      },
+      {
+        "date": "2025-10-23",
+        "actual": 2.0
+      },
+      {
+        "date": "2025-10-24",
+        "actual": 8.0
+      },
+      {
+        "date": "2025-10-25",
+        "actual": 11.0
+      },
+      {
+        "date": "2025-10-26",
+        "actual": 9.0
+      },
+      {
+        "date": "2025-10-27",
+        "actual": 7.0
+      },
+      {
+        "date": "2025-10-28",
+        "actual": 13.0
+      },
+      {
+        "date": "2025-10-29",
+        "actual": 6.0
+      },
+      {
+        "date": "2025-10-30",
+        "actual": 12.0
+      },
+      {
+        "date": "2025-10-31",
+        "actual": 5.0
+      },
+      {
+        "date": "2025-11-01",
+        "actual": 9.0
+      },
+      {
+        "date": "2025-11-02",
+        "actual": 7.0
+      },
+      {
+        "date": "2025-11-03",
+        "actual": 6.0
+      },
+      {
+        "date": "2025-11-04",
+        "actual": 8.0
+      },
+      {
+        "date": "2025-11-05",
+        "actual": 9.0
+      },
+      {
+        "date": "2025-11-06",
+        "actual": 9.0
+      },
+      {
+        "date": "2025-11-07",
+        "actual": 9.0
+      },
+      {
+        "date": "2025-11-08",
+        "actual": 4.0
+      },
+      {
+        "date": "2025-11-09",
+        "actual": 5.0
+      },
+      {
+        "date": "2025-11-10",
+        "actual": 8.0
+      },
+      {
+        "date": "2025-11-11",
+        "actual": 7.0
+      },
+      {
+        "date": "2025-11-12",
+        "actual": 8.0
+      },
+      {
+        "date": "2025-11-13",
+        "actual": 9.0
+      },
+      {
+        "date": "2025-11-14",
+        "actual": 4.0
+      },
+      {
+        "date": "2025-11-15",
+        "actual": 10.0
+      },
+      {
+        "date": "2025-11-16",
+        "actual": 11.0
+      },
+      {
+        "date": "2025-11-17",
+        "actual": 10.0
+      },
+      {
+        "date": "2025-11-18",
+        "actual": 12.0
+      },
+      {
+        "date": "2025-11-19",
+        "actual": 11.0
+      },
+      {
+        "date": "2025-11-20",
+        "actual": 8.0
+      },
+      {
+        "date": "2025-11-21",
+        "actual": 8.0
+      },
+      {
+        "date": "2025-11-22",
+        "actual": 3.0
+      },
+      {
+        "date": "2025-11-23",
+        "actual": 9.0
+      },
+      {
+        "date": "2025-11-24",
+        "actual": 10.0
+      },
+      {
+        "date": "2025-11-25",
+        "actual": 11.0
+      },
+      {
+        "date": "2025-11-26",
+        "actual": 3.0
+      },
+      {
+        "date": "2025-11-27",
+        "actual": 12.0
+      },
+      {
+        "date": "2025-11-28",
+        "actual": 8.0
+      },
+      {
+        "date": "2025-11-29",
+        "actual": 13.0
+      },
+      {
+        "date": "2025-11-30",
+        "actual": 15.0
+      },
+      {
+        "date": "2025-12-01",
+        "actual": 11.0
+      },
+      {
+        "date": "2025-12-02",
+        "actual": 11.0
+      },
+      {
+        "date": "2025-12-03",
+        "actual": 10.0
+      },
+      {
+        "date": "2025-12-04",
+        "actual": 6.0
+      },
+      {
+        "date": "2025-12-05",
+        "actual": 6.0
+      },
+      {
+        "date": "2025-12-06",
+        "actual": 8.0
+      },
+      {
+        "date": "2025-12-07",
+        "actual": 12.0
+      },
+      {
+        "date": "2025-12-08",
+        "actual": 12.0
+      },
+      {
+        "date": "2025-12-09",
+        "actual": 10.0
+      },
+      {
+        "date": "2025-12-10",
+        "actual": 14.0
+      },
+      {
+        "date": "2025-12-11",
+        "actual": 5.0
+      },
+      {
+        "date": "2025-12-12",
+        "actual": 14.0
+      },
+      {
+        "date": "2025-12-13",
+        "actual": 7.0
+      },
+      {
+        "date": "2025-12-14",
+        "actual": 15.0
+      },
+      {
+        "date": "2025-12-15",
+        "actual": 9.0
+      },
+      {
+        "date": "2025-12-16",
+        "actual": 6.0
+      },
+      {
+        "date": "2025-12-17",
+        "actual": 4.0
+      },
+      {
+        "date": "2025-12-18",
+        "actual": 8.0
+      },
+      {
+        "date": "2025-12-19",
+        "actual": 10.0
+      },
+      {
+        "date": "2025-12-20",
+        "actual": 15.0
+      },
+      {
+        "date": "2025-12-21",
+        "actual": 15.0
+      },
+      {
+        "date": "2025-12-22",
+        "actual": 8.0
+      },
+      {
+        "date": "2025-12-23",
+        "actual": 12.0
+      },
+      {
+        "date": "2025-12-24",
+        "actual": 13.0
+      },
+      {
+        "date": "2025-12-25",
+        "actual": 13.0
+      },
+      {
+        "date": "2025-12-26",
+        "actual": 13.0
+      },
+      {
+        "date": "2025-12-27",
+        "actual": 7.0
+      },
+      {
+        "date": "2025-12-28",
+        "actual": 9.0
+      },
+      {
+        "date": "2025-12-29",
+        "actual": 9.0
+      },
+      {
+        "date": "2025-12-30",
+        "actual": 13.0
+      },
+      {
+        "date": "2025-12-31",
+        "actual": 12.0
+      }
+    ],
+    "forecast": [
+      {
+        "date": "2026-01-01",
+        "predicted": 10.1786,
+        "lower": 4.0841,
+        "upper": 16.273
+      },
+      {
+        "date": "2026-01-02",
+        "predicted": 10.1786,
+        "lower": 4.0841,
+        "upper": 16.273
+      },
+      {
+        "date": "2026-01-03",
+        "predicted": 10.1786,
+        "lower": 4.0841,
+        "upper": 16.273
+      },
+      {
+        "date": "2026-01-04",
+        "predicted": 10.1786,
+        "lower": 4.0841,
+        "upper": 16.273
+      },
+      {
+        "date": "2026-01-05",
+        "predicted": 10.1786,
+        "lower": 4.0841,
+        "upper": 16.273
+      },
+      {
+        "date": "2026-01-06",
+        "predicted": 10.1786,
+        "lower": 4.0841,
+        "upper": 16.273
+      },
+      {
+        "date": "2026-01-07",
+        "predicted": 10.1786,
+        "lower": 4.0841,
+        "upper": 16.273
+      },
+      {
+        "date": "2026-01-08",
+        "predicted": 10.1786,
+        "lower": 4.0841,
+        "upper": 16.273
+      },
+      {
+        "date": "2026-01-09",
+        "predicted": 10.1786,
+        "lower": 4.0841,
+        "upper": 16.273
+      },
+      {
+        "date": "2026-01-10",
+        "predicted": 10.1786,
+        "lower": 4.0841,
+        "upper": 16.273
+      },
+      {
+        "date": "2026-01-11",
+        "predicted": 10.1786,
+        "lower": 4.0841,
+        "upper": 16.273
+      },
+      {
+        "date": "2026-01-12",
+        "predicted": 10.1786,
+        "lower": 4.0841,
+        "upper": 16.273
+      },
+      {
+        "date": "2026-01-13",
+        "predicted": 10.1786,
+        "lower": 4.0841,
+        "upper": 16.273
+      },
+      {
+        "date": "2026-01-14",
+        "predicted": 10.1786,
+        "lower": 4.0841,
+        "upper": 16.273
+      },
+      {
+        "date": "2026-01-15",
+        "predicted": 10.1786,
+        "lower": 4.0841,
+        "upper": 16.273
+      },
+      {
+        "date": "2026-01-16",
+        "predicted": 10.1786,
+        "lower": 4.0841,
+        "upper": 16.273
+      },
+      {
+        "date": "2026-01-17",
+        "predicted": 10.1786,
+        "lower": 4.0841,
+        "upper": 16.273
+      },
+      {
+        "date": "2026-01-18",
+        "predicted": 10.1786,
+        "lower": 4.0841,
+        "upper": 16.273
+      },
+      {
+        "date": "2026-01-19",
+        "predicted": 10.1786,
+        "lower": 4.0841,
+        "upper": 16.273
+      },
+      {
+        "date": "2026-01-20",
+        "predicted": 10.1786,
+        "lower": 4.0841,
+        "upper": 16.273
+      },
+      {
+        "date": "2026-01-21",
+        "predicted": 10.1786,
+        "lower": 4.0841,
+        "upper": 16.273
+      },
+      {
+        "date": "2026-01-22",
+        "predicted": 10.1786,
+        "lower": 4.0841,
+        "upper": 16.273
+      },
+      {
+        "date": "2026-01-23",
+        "predicted": 10.1786,
+        "lower": 4.0841,
+        "upper": 16.273
+      },
+      {
+        "date": "2026-01-24",
+        "predicted": 10.1786,
+        "lower": 4.0841,
+        "upper": 16.273
+      },
+      {
+        "date": "2026-01-25",
+        "predicted": 10.1786,
+        "lower": 4.0841,
+        "upper": 16.273
+      },
+      {
+        "date": "2026-01-26",
+        "predicted": 10.1786,
+        "lower": 4.0841,
+        "upper": 16.273
+      },
+      {
+        "date": "2026-01-27",
+        "predicted": 10.1786,
+        "lower": 4.0841,
+        "upper": 16.273
+      },
+      {
+        "date": "2026-01-28",
+        "predicted": 10.1786,
+        "lower": 4.0841,
+        "upper": 16.273
+      },
+      {
+        "date": "2026-01-29",
+        "predicted": 10.1786,
+        "lower": 4.0841,
+        "upper": 16.273
+      },
+      {
+        "date": "2026-01-30",
+        "predicted": 10.1786,
+        "lower": 4.0841,
+        "upper": 16.273
+      }
+    ],
+    "total": 305.3571,
+    "methodology": "Chronological train / validation / test split. Select lowest validation MAE, evaluate on untouched later test dates, then refit on all usable history for future forecasts. No random shuffle or future features. Three CPU-only models, including a fitted ridge regression.",
+    "limitations": "Uses up to 1,095 consecutive observed days ending at the latest usable date. Forecast dates follow the dataset, not today. Returns and incomplete days break continuity. Shaded range is a heuristic +/-1.96 validation RMSE, not a calibrated confidence interval. No final academic evaluation dataset is selected."
+  },
+  "inventory": {
+    "rows": [
+      {
+        "product": "P001",
+        "stock": 200.0,
+        "stock_date": "2025-12-31",
+        "demand_as_of": "2025-12-31",
+        "forecast_daily": 10.179,
+        "lead_days": 3.0,
+        "lead_source": "Observed",
+        "safety_stock": 10,
+        "reorder_point": 41,
+        "target_stock": 183,
+        "reorder_quantity": 0,
+        "days_cover": 19.6,
+        "risk": "Healthy"
+      },
+      {
+        "product": "P002",
+        "stock": 230.0,
+        "stock_date": "2025-12-31",
+        "demand_as_of": "2025-12-31",
+        "forecast_daily": 10.893,
+        "lead_days": 4.0,
+        "lead_source": "Observed",
+        "safety_stock": 13,
+        "reorder_point": 57,
+        "target_stock": 209,
+        "reorder_quantity": 0,
+        "days_cover": 21.1,
+        "risk": "Healthy"
+      },
+      {
+        "product": "P003",
+        "stock": 260.0,
+        "stock_date": "2025-12-31",
+        "demand_as_of": "2025-12-31",
+        "forecast_daily": 11.834,
+        "lead_days": 5.0,
+        "lead_source": "Observed",
+        "safety_stock": 12,
+        "reorder_point": 72,
+        "target_stock": 237,
+        "reorder_quantity": 0,
+        "days_cover": 22.0,
+        "risk": "Healthy"
+      },
+      {
+        "product": "P004",
+        "stock": 290.0,
+        "stock_date": "2025-12-31",
+        "demand_as_of": "2025-12-31",
+        "forecast_daily": 14.635,
+        "lead_days": 6.0,
+        "lead_source": "Observed",
+        "safety_stock": 15,
+        "reorder_point": 103,
+        "target_stock": 308,
+        "reorder_quantity": 0,
+        "days_cover": 19.8,
+        "risk": "Healthy"
+      },
+      {
+        "product": "P005",
+        "stock": 320.0,
+        "stock_date": "2025-12-31",
+        "demand_as_of": "2025-12-31",
+        "forecast_daily": 17.05,
+        "lead_days": 7.0,
+        "lead_source": "Observed",
+        "safety_stock": 13,
+        "reorder_point": 132,
+        "target_stock": 371,
+        "reorder_quantity": 0,
+        "days_cover": 18.8,
+        "risk": "Healthy"
+      },
+      {
+        "product": "P006",
+        "stock": 350.0,
+        "stock_date": "2025-12-31",
+        "demand_as_of": "2025-12-31",
+        "forecast_daily": 24.286,
+        "lead_days": 8.0,
+        "lead_source": "Observed",
+        "safety_stock": 16,
+        "reorder_point": 210,
+        "target_stock": 550,
+        "reorder_quantity": 0,
+        "days_cover": 14.4,
+        "risk": "Healthy"
+      }
+    ],
+    "excluded": [],
+    "unexamined_products": 0,
+    "at_risk": 0,
+    "reorder_units": 0,
+    "assumptions": {
+      "service_level": 0.95,
+      "fallback_lead_days": 7,
+      "review_days": 14
+    },
+    "methodology": "Mean demand uses the selected model\u2019s next 30 days. Safety stock = normal service factor \u00d7 observed last-28-day demand standard deviation \u00d7 sqrt(lead days). Reorder point = mean daily demand \u00d7 lead + safety stock. If at/below the point, buy to lead + review coverage plus safety stock. No on-order, reserved stock, MOQ or supplier variability is available; recommendations are indicative. Stock snapshots not aligned to the final demand date suppress purchasing quantities. Only the first 200 identified products are evaluated."
+  }
+}

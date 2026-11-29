@@ -1,0 +1,8 @@
+{
+  "runner": "Playwright Chromium",
+  "mode": "production frontend",
+  "tests": 16,
+  "status": "passed",
+  "failedTests": [],
+  "scope": "Full suite before the final factual Data Studio copy correction; production rebuild and layout checks cover the corrected copy."
+}

@@ -1,0 +1,9 @@
+target,model,horizon_days,predicted_quantity
+Product P001,Random Forest,7,74.2922
+Product P001,Random Forest,30,314.8601
+Product P001,Random Forest,60,629.3472
+Product P001,Random Forest,90,949.702
+Aggregate observed quantity,XGBoost,7,725.3705
+Aggregate observed quantity,XGBoost,30,3084.8753
+Aggregate observed quantity,XGBoost,60,6206.8643
+Aggregate observed quantity,XGBoost,90,9291.5212

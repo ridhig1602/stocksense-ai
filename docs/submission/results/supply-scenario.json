@@ -1,0 +1,40 @@
+{
+  "product": "P001",
+  "as_of": "2025-12-31",
+  "baseline": {
+    "product": "P001",
+    "stock": 200.0,
+    "stock_date": "2025-12-31",
+    "demand_as_of": "2025-12-31",
+    "forecast_daily": 10.495337,
+    "lead_days": 3.0,
+    "lead_source": "Observed",
+    "safety_stock": 10,
+    "reorder_point": 41,
+    "target_stock": 188,
+    "reorder_quantity": 0,
+    "days_cover": 19.1,
+    "risk": "Healthy",
+    "abc_class": "A",
+    "abc_revenue": 54930.0,
+    "slow_moving": false,
+    "demand_method": "Random Forest",
+    "recommendation": "Monitor stock at the next review."
+  },
+  "assumptions": {
+    "demand_change_percent": 20,
+    "supplier_delay_days": 5,
+    "replenishment_quantity": 100,
+    "fallback_lead_days": 7,
+    "review_days": 14
+  },
+  "estimate": {
+    "daily_demand": 12.5944,
+    "arrival_days": 8.0,
+    "stock_at_arrival_before_receipt": 99.2448,
+    "shortfall_before_receipt": 0,
+    "net_stock_after_receipt": 199.2448,
+    "days_cover_after_receipt": 15.82
+  },
+  "methodology": "Hypothetical estimate from the dataset as-of date. Constant scaled daily demand is consumed before an assumed delivery at observed/fallback lead time plus delay. Negative balance represents unmet demand/backlog; receipt offsets that balance. No automatic order, demand elasticity, or delivery guarantee."
+}

@@ -1,0 +1,56 @@
+// Run while npm run dev is serving. Creates local Phase 1.5 QA evidence.
+import { chromium } from '@playwright/test';
+const browser = await chromium.launch();
+const page = await browser.newPage({ viewport: { width:1440, height:1000 }, deviceScaleFactor:1 });
+const errors=[];
+page.on('pageerror', error=>errors.push(error.message));
+const base='http://127.0.0.1:3000';
+const out='docs/screenshots/';
+async function shot(name,fullPage=false){if(fullPage)await page.evaluate(()=>scrollTo({top:0,behavior:'instant'}));await page.waitForTimeout(300);await page.screenshot({path:`${out}${name}.png`,fullPage});}
+await page.goto(base);
+await page.locator('.brand-intro').waitFor({state:'visible'});
+await page.waitForTimeout(1050);
+await shot('intro');
+await page.locator('.brand-intro').waitFor({state:'detached'});
+await page.evaluate(()=>document.fonts.ready);
+await shot('landing-desktop-dark');
+// Exercise scroll reveals before capturing the entire page.
+for(let y=0;y<await page.evaluate(()=>document.body.scrollHeight);y+=650){await page.evaluate(y=>scrollTo({top:y,behavior:'instant'}),y);await page.waitForTimeout(80);}
+await page.waitForTimeout(700);
+await page.evaluate(()=>scrollTo({top:0,behavior:'instant'}));
+await shot('landing-full-dark',true);
+await page.locator('.bento-grid').screenshot({path:`${out}landing-bento-dark.png`,style:'.reading-progress{visibility:hidden}'});
+await page.evaluate(()=>scrollTo({top:0,behavior:'instant'}));
+await page.getByRole('button',{name:'Switch to light theme'}).click();
+await shot('landing-desktop-light');
+await page.setViewportSize({width:390,height:844});
+await page.getByRole('button',{name:'Switch to dark theme'}).click();
+await shot('landing-mobile-dark',true);
+await shot('landing-mobile-hero');
+await page.setViewportSize({width:768,height:1024});
+await shot('landing-tablet-dark');
+await page.setViewportSize({width:1440,height:1000});
+await page.goto(`${base}/workspace`);
+await page.getByText('FastAPI is online · API v0.1.0').waitFor();
+await shot('workspace-desktop-dark',true);
+await page.getByRole('button',{name:'Search workspace'}).click();
+await page.getByRole('combobox',{name:'Search modules'}).fill('forecast');
+await shot('command-palette');
+await page.keyboard.press('Escape');
+await page.getByRole('button',{name:'Switch to light theme'}).click();
+await shot('workspace-desktop-light',true);
+await page.setViewportSize({width:390,height:844});
+await shot('workspace-mobile-light',true);
+await page.setViewportSize({width:1440,height:1000});
+await page.route('**/api/v1/health',route=>route.abort());
+await page.getByRole('button',{name:'Check connection'}).click();
+await page.getByText(/Backend unavailable/).waitFor();
+await shot('workspace-api-error',true);
+await page.unroute('**/api/v1/health');
+await page.route('**/api/v1/health',async route=>{await new Promise(resolve=>setTimeout(resolve,1500));await route.continue();});
+await page.getByRole('button',{name:'Check connection'}).click();
+await page.getByText('Checking the FastAPI service…').waitFor();
+await shot('workspace-api-loading',true);
+console.log(JSON.stringify({screenshots:14,browserErrors:errors}));
+await browser.close();
+if(errors.length) process.exitCode=1;

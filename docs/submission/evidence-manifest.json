@@ -1,0 +1,86 @@
+{
+  "kind": "Synthetic demonstration evidence",
+  "pipeline_version": "lag-calendar-v1",
+  "files": [
+    {
+      "path": "figures/actual-versus-predicted.png",
+      "sha256": "d43c9022b850ba2d5cc02f8728835bfefb9c131c20302825951260cc5ba45a29"
+    },
+    {
+      "path": "figures/actual-versus-predicted.svg",
+      "sha256": "38859fc7bba2bd9384e76a6e47db2a2bfcdb22c300e09d5959b540c2f4d9998b"
+    },
+    {
+      "path": "figures/forecast-90-days.png",
+      "sha256": "553145b9d80f87b36675a68db6c2e6be4080f50934aa0c9e0af60afa64ecd678"
+    },
+    {
+      "path": "figures/forecast-90-days.svg",
+      "sha256": "2b06f40cb3e1f9c77eb7ec1dcf0552df4b237388831b4fcb15a637c4e1b21e36"
+    },
+    {
+      "path": "figures/model-comparison.png",
+      "sha256": "d13dc9ed153f369aa8a41964879d19cb3091e3c31ab31e25f709c3b9079ef7ec"
+    },
+    {
+      "path": "figures/model-comparison.svg",
+      "sha256": "81b105f0ef2f0ee1c27556fc029cc9f7d96138ebe031e195fdf6d7b5a6b02b87"
+    },
+    {
+      "path": "figures/monthly-eda.png",
+      "sha256": "b3c0b825ceba4fa9bc63fa51badca566e842d8a7852617f6c2e9e555b305deb8"
+    },
+    {
+      "path": "figures/monthly-eda.svg",
+      "sha256": "245dfe0b0ca137c308a3ceb97b3d9acc084026691a158cedb1e6f1aaee485edc"
+    },
+    {
+      "path": "tables/actual-versus-predicted.csv",
+      "sha256": "52d08350bbffc6a4061fbf9b51d524e947a9da819d3ca2f3a981bf65d644f22e"
+    },
+    {
+      "path": "tables/daily-forecasts.csv",
+      "sha256": "5bdf0de464b4d254879e4ae292f2f894aaed8223327f020d27605a42d9d2979b"
+    },
+    {
+      "path": "tables/forecast-horizons.csv",
+      "sha256": "e712826a70e5e726966b1d62bfe0ad8af87d3845b78b2a05f646a097148cdc27"
+    },
+    {
+      "path": "tables/model-comparison.csv",
+      "sha256": "0f93c8d6b6b9e54c3ce59556fe12442df153c39bf9d9416556fe057d388012d2"
+    },
+    {
+      "path": "results/aggregate-forecast.json",
+      "sha256": "ac8461a9123e225eeac759b0160c7ec9e02bba3852ccb204532d76cba9914d1f"
+    },
+    {
+      "path": "results/eda.json",
+      "sha256": "4bd8f7f1909859f14744159100f3b96960e54d8f6bb01b09bf1550dc79194c8f"
+    },
+    {
+      "path": "results/inventory.json",
+      "sha256": "df80990cba7365f962c9e6f751ad506b7070159de42e5b9544a42ffa376c1a9f"
+    },
+    {
+      "path": "results/preprocessing.json",
+      "sha256": "e63ec099ee634b63a6b49293f82c78bbdcdf0667af5645dbd1f399b329259661"
+    },
+    {
+      "path": "results/product-forecast.json",
+      "sha256": "8150305ff28b75f91b18a16709ffc027d9b7f83737a640b07ef0356339132ba9"
+    },
+    {
+      "path": "results/provenance.json",
+      "sha256": "c990e83a02e3643806f7c6edb70f7d0ba071786bdd26318191b1046ce43ac915"
+    },
+    {
+      "path": "results/sample-business-report.pdf",
+      "sha256": "b8283493205d96e62e8aea7fd694e892aeaa98bf8edb7125fa18f211422a5ebb"
+    },
+    {
+      "path": "results/supply-scenario.json",
+      "sha256": "f6b1d7e220eaf6d5fcfee596253bddb9aebbb917d0501648a38bc2041ccb95f1"
+    }
+  ]
+}

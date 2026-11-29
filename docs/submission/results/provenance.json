@@ -1,0 +1,6 @@
+{
+  "kind": "Synthetic demonstration; not real-world evaluation",
+  "seed": 20261129,
+  "sha256": "ab8ee839aa76c1db938d28f39f899974d6ed03bbd070af0541c69aba7d0c1ee2",
+  "model_artifacts": "data/core-evidence/catalog.sqlite3 (private, locally generated joblib BLOBs)"
+}
