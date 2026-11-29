@@ -48,6 +48,10 @@ test('interactive illustrative previews and light theme work', async ({ page })=
 });
 test('command palette keyboard navigation, empty results, escape, focus restoration', async ({ page })=>{
   await page.goto('/workspace');
+  // Wait for the hydrated workspace shell before sending the global shortcut.
+  // This avoids a production-only race where navigation completes before the
+  // command-menu key listener has been attached.
+  await expect(page.getByRole('button',{name:'Search workspace'})).toBeVisible();
   await page.keyboard.press('Control+k');
   const input=page.getByRole('combobox',{name:'Search modules'});
   await expect(input).toBeFocused();
