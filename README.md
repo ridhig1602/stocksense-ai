@@ -2,6 +2,8 @@
 
 # StockSense AI
 
+[![Release checks](https://github.com/your-actual-username/stocksense-ai/actions/workflows/ci.yml/badge.svg)](https://github.com/your-actual-username/stocksense-ai/actions/workflows/ci.yml)
+
 **Local business intelligence, demand forecasting and inventory decision support.**
 
 StockSense AI turns CSV/XLSX business records into validated datasets, historical analytics, reproducible machine-learning comparisons, demand forecasts and understandable replenishment estimates. It is industry-independent: product taxonomy, currency labels, quantity units and date conventions are configurable. It is not a stock-market trading application.
@@ -125,6 +127,18 @@ Interactive OpenAPI: **http://127.0.0.1:8000/docs** while the API runs. [Endpoin
 - There is no authentication, multi-tenancy, cloud database, external LLM, notification service or public deployment. Security checks are targeted regression coverage, not a formal audit.
 
 [Deployment preparation](deploy/README.md) includes private Docker Compose and separate frontend/API Dockerfiles. Compose configuration validates; container image builds/runtime have not been tested. No service has been deployed or purchased.
+
+For a future public deployment, keep the frontend and API behind HTTPS and add real identity/business isolation, rate limits, persistent private storage, backups and deletion controls before enabling data routes. The current release is intentionally safe for local demonstration and GitHub source publication; it is not a public multi-tenant service.
+
+## Final submission checklist
+
+- [ ] Run `npm run dev` and confirm the landing page opens at `http://127.0.0.1:3000`.
+- [ ] Use **Launch live demo** and show Data Studio, Analytics, ML Laboratory, Forecasting and Inventory Intelligence.
+- [ ] Demonstrate one scenario, one supported Copilot question and PDF/CSV report export.
+- [ ] Confirm `npm run test:api`, `npm run typecheck`, `npm run build` and the production Playwright suite pass.
+- [ ] Review the [technical report](docs/submission/TECHNICAL_REPORT.md), screenshots and actual metrics.
+- [ ] Check `git status` for private datasets, `.env` files or local model/database artifacts before pushing.
+- [ ] Replace `your-actual-username` in this badge after creating the GitHub repository.
 
 ## Future improvements
 
