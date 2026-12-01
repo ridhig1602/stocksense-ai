@@ -1,0 +1,6 @@
+{
+  "buildCommand": "npm run build --workspace @stocksense/web",
+  "installCommand": "npm ci",
+  "framework": "nextjs",
+  "outputDirectory": "apps/web/.next"
+}

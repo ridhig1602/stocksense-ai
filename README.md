@@ -128,7 +128,7 @@ Interactive OpenAPI: **http://127.0.0.1:8000/docs** while the API runs. [Endpoin
 
 [Deployment preparation](deploy/README.md) includes private Docker Compose and separate frontend/API Dockerfiles. Compose configuration validates; container image builds/runtime have not been tested. No service has been deployed or purchased.
 
-For a future public deployment, keep the frontend and API behind HTTPS and add real identity/business isolation, rate limits, persistent private storage, backups and deletion controls before enabling data routes. The current release is intentionally safe for local demonstration and GitHub source publication; it is not a public multi-tenant service.
+For a hosted synthetic demo, deploy the API with Render and the frontend with Vercel using the prepared `render.yaml` and `vercel.json`. Set `STOCKSENSE_CORS_ORIGINS` on Render to the exact Vercel URL and `NEXT_PUBLIC_API_URL` on Vercel to the exact Render URL, then redeploy the frontend. The Render free tier has temporary storage. Do not upload private data. A public business deployment still needs authentication, isolation, rate limits, persistent storage, backups and deletion controls.
 
 ## Final submission checklist
 

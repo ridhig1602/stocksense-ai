@@ -1,4 +1,4 @@
-"""Infrastructure and bounded local data APIs. Production data access awaits Phase 6 authentication."""
+"""Infrastructure and bounded data APIs for local and explicitly enabled demos."""
 from typing import Literal
 from fastapi import FastAPI, Request
 from fastapi.middleware.cors import CORSMiddleware
@@ -8,6 +8,7 @@ from pydantic_settings import BaseSettings, SettingsConfigDict
 class Settings(BaseSettings):
     environment: Literal['local', 'test', 'production'] = 'local'
     cors_origins: list[str] = ['http://localhost:3000', 'http://127.0.0.1:3000']
+    enable_data: bool = False
     model_config = SettingsConfigDict(env_prefix='STOCKSENSE_', env_file='.env', extra='ignore')
 
 class HealthResponse(BaseModel):
@@ -38,8 +39,8 @@ async def dataset_error(request: Request, exc: DataError):
 @app.middleware('http')
 async def local_data_boundary(request: Request, call_next):
     if request.url.path.startswith('/api/v1/data'):
-        if settings.environment == 'production':
-            return JSONResponse(status_code=503, content={'detail':'Local data endpoints are disabled in production until authenticated business isolation is implemented.'})
+        if settings.environment == 'production' and not settings.enable_data:
+            return JSONResponse(status_code=503, content={'detail':'Data endpoints are disabled in production unless explicitly enabled for this demo.'})
         length = request.headers.get('content-length')
         if length and (not length.isdigit() or int(length) > MAX_BYTES + 256 * 1024):
             return JSONResponse(status_code=413, content={'detail':'Request exceeds the 10 MiB upload limit.'})

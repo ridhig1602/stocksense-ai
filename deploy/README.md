@@ -13,7 +13,7 @@ docker compose config
 docker compose up --build
 ```
 
-Visit `http://127.0.0.1:3000`. Both published ports are explicitly bound to **127.0.0.1**. The Compose file deliberately uses `STOCKSENSE_ENVIRONMENT=local` only for this private loopback preview. API images used outside Compose default to `production`, which disables all data endpoints (503). A 200 health response is infrastructure availability, not proof that data routes are enabled.
+Visit `http://127.0.0.1:3000`. Both published ports are explicitly bound to **127.0.0.1**. The Compose file deliberately uses `STOCKSENSE_ENVIRONMENT=local` only for this private loopback preview. API images used outside Compose default to `production`, which disables all data endpoints (503) unless `STOCKSENSE_ENABLE_DATA=true` is explicitly set. A 200 health response is infrastructure availability, not proof that data routes are enabled.
 
 `docker compose down` preserves the named data volume. `docker compose down --volumes` permanently deletes it; use only if intentionally discarding data. Host Python startup uses root `data/`, a separate store. Never add either store, model blobs, actual uploaded business files or secrets to a public repository.
 
@@ -28,4 +28,10 @@ Docker Compose configuration validation passed (`docker compose config --quiet`)
 - `NEXT_PUBLIC_API_URL` is a browser-visible **build-time** frontend setting. Changing a runtime variable alone does not rewrite an existing Next build. Use an approved HTTPS API origin and matching CORS allowlist if deployment is later authorized. `NEXT_PUBLIC_SITE_URL` controls social metadata. Never put credentials in public frontend variables.
 - Fitted joblib blobs are internally generated and trusted locally. Never deserialize arbitrary uploaded models or restore untrusted database files.
 
-No Render/Vercel auto-deployment hook or public publishing action is configured. A static screenshot/video portfolio is safe to share only after verifying that it contains synthetic demonstration data; deployment approval remains separate.
+## Beginner-friendly hosted demo
+
+The repository includes `render.yaml` for the FastAPI service and `vercel.json` for the Next.js frontend. The intended free-tier setup is Render for the API and Vercel for the frontend. Render's free tier has temporary disk, so uploaded datasets and trained models can disappear after a restart; use the one-click synthetic demo for a portfolio link.
+
+For Render, set `STOCKSENSE_CORS_ORIGINS` to the exact Vercel origin, such as `https://stocksense-ai.vercel.app` (no trailing slash). For Vercel, set `NEXT_PUBLIC_API_URL` to the deployed Render origin, such as `https://stocksense-api.onrender.com` (no trailing slash), then redeploy the frontend after changing it.
+
+`STOCKSENSE_ENABLE_DATA=true` intentionally enables the demo's unauthenticated workspace data routes. Use this only with synthetic portfolio data. A real production deployment still requires authentication, abuse limits, persistent private storage, backups and deletion controls. No public deployment has been performed from this workspace.
