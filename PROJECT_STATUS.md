@@ -1,6 +1,6 @@
 # Project status
 
-Updated: **2026-11-30**. **Final local portfolio and technical submission release ready.** The complete application is implemented and verified locally. No public deployment has occurred; public authenticated data hosting is outside this release.
+Updated: **2026-12-01**. **Final local portfolio and technical submission release ready.** The complete application is implemented and verified locally. No public deployment has occurred; public authenticated data hosting is outside this release.
 
 ## Completed application
 
@@ -51,6 +51,8 @@ MAPE covers all 28 nonzero test observations per target. P001's negative R² is 
 ## Startup and remaining limitations
 
 After installing dependencies as documented, run **`npm run dev`** from the root and open **http://127.0.0.1:3000**. Select **Launch live demo** or upload CSV/XLSX. No account/API key is required. Stop an existing preview server before starting another on the same ports.
+
+Final smoke verification on 2026-12-01 started both local servers successfully: API health returned HTTP 200 and the frontend returned HTTP 200. The focused recruiter demo path passed in 8.8 seconds, covering the landing demo, aggregate/product forecasting, inventory assumptions, scenario controls, deterministic Copilot and PDF/CSV exports.
 
 No blocker remains for local demonstration or the requested technical evidence package. Forecasts need at least 42 consecutive usable daily quantities; horizon cannot exceed history length; history cap is 1,095 days. Aggregate scope requires compatible units. Test blocks are at most 28 days; independent 60/90-day accuracy remains unestablished and bands are heuristic. Inventory evaluates at most 200 products, ABC up to 500; absent fields and misaligned stock snapshots limit recommendations. No on-order/reserved stock or supplier variability is invented.
 
