@@ -7,9 +7,23 @@ from pydantic_settings import BaseSettings, SettingsConfigDict
 
 class Settings(BaseSettings):
     environment: Literal['local', 'test', 'production'] = 'local'
-    cors_origins: list[str] = ['http://localhost:3000', 'http://127.0.0.1:3000']
+    # Accept both Render's simple URL field and the JSON-list format used by .env files.
+    cors_origins: str = 'http://localhost:3000,http://127.0.0.1:3000'
     enable_data: bool = False
     model_config = SettingsConfigDict(env_prefix='STOCKSENSE_', env_file='.env', extra='ignore')
+
+    @property
+    def cors_origin_list(self) -> list[str]:
+        value = self.cors_origins.strip()
+        if value.startswith('['):
+            import json
+            try:
+                parsed = json.loads(value)
+                if isinstance(parsed, list):
+                    return [str(origin).strip() for origin in parsed if str(origin).strip()]
+            except json.JSONDecodeError:
+                pass
+        return [origin.strip() for origin in value.split(',') if origin.strip()]
 
 class HealthResponse(BaseModel):
     status: Literal['ok'] = 'ok'
@@ -19,7 +33,7 @@ class HealthResponse(BaseModel):
 
 settings = Settings()
 app = FastAPI(title='StockSense AI API', version='0.1.0', description='Local business intelligence: ingestion, analytics, chronological ML forecasts, inventory, scenarios and reports.')
-app.add_middleware(CORSMiddleware, allow_origins=settings.cors_origins, allow_credentials=False, allow_methods=['GET','POST','DELETE'], allow_headers=['Content-Type','X-Workspace-Key'], expose_headers=['Content-Disposition'])
+app.add_middleware(CORSMiddleware, allow_origins=settings.cors_origin_list, allow_credentials=False, allow_methods=['GET','POST','DELETE'], allow_headers=['Content-Type','X-Workspace-Key'], expose_headers=['Content-Disposition'])
 
 @app.get('/api/v1/health', response_model=HealthResponse, tags=['System'])
 def health() -> HealthResponse:
