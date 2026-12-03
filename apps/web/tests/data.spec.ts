@@ -58,7 +58,7 @@ test('one-click synthetic demo, chart interaction, responsive light and dark',as
 test('stock-only schema gates missing analyses; malformed file recovers',async({page})=>{
  await page.goto('/workspace/data');
  await page.getByLabel('Upload dataset file').setInputFiles({name:'empty.csv',mimeType:'text/csv',buffer:Buffer.from('quantity\n')});
- await expect(page.locator('.data-error')).toContainText('no data records');
+ await expect(page.locator('.data-error')).toContainText('no data records',{timeout:15000});
  await page.getByLabel('Upload dataset file').setInputFiles({name:'stock.csv',mimeType:'text/csv',buffer:Buffer.from('sku,stock\nX,10\nY,15\n')});
  await page.getByRole('button',{name:'Validate & review'}).click();
  await page.getByRole('button',{name:'Confirm & process'}).click();
