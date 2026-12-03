@@ -8,7 +8,10 @@ test('upload, manually map, review, process, filter, export, and persist',async(
  await page.goto('/workspace/data');
  await page.getByLabel('Upload dataset file').setInputFiles({name:'independent-business.csv',mimeType:'text/csv',buffer:Buffer.from('When,SKU,Units Sold,Price,Unit Cost,Category,Customer ID,Extra\n2025-01-01,001,2,10,6,Services,C01,alpha\n2025-01-02,002,3,20,12,Meals,C02,beta\n2025-01-03,001,4,10,,Services,C01,gamma\n')});
  await expect(page.getByRole('heading',{name:'Map once. Unlock the right insights.'})).toBeVisible();
- await page.getByLabel('Map Transaction date',{exact:true}).selectOption('When');
+ const dateMapping=page.getByLabel('Map Transaction date',{exact:true});
+ await expect(dateMapping).toBeVisible({timeout:15000});
+ await expect(dateMapping.getByRole('option',{name:'When',exact:true})).toBeAttached();
+ await dateMapping.selectOption('When');
  await page.getByLabel('Currency code').fill('USD');
  await page.getByLabel('Quantity unit').fill('orders');
  await page.getByRole('button',{name:'Validate & review'}).click();
