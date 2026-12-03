@@ -12,6 +12,7 @@ All nine workspace pages are functional: executive dashboard, Data Studio, Busin
 - Product/aggregate forecasts up to 90 days where history supports the horizon. Existing model runs reused across horizon changes and restarts; reprocessing/deletion invalidates runs.
 - Stock risks, safety stock, reorder quantities, days cover, historical-revenue ABC classes, slow-moving flags, supplier lead assumptions and understandable recommendations. Uses saved forecast demand or disclosed historical fallback.
 - Functional financial and supplier-delay/replenishment scenarios; deterministic supported-question Copilot without a paid LLM/API key; genuine PDF/CSV exports.
+- Added repeatable upload fixtures in `docs/sample-data/` (CSV and XLSX, 140 synthetic rows using alternate business column names) plus `scripts/generate-upload-samples.py` for testing the full mapping → validation → analytics workflow without real customer data.
 
 Current model methodology: `docs/accelerated-core.md`. Older three-model documents/evidence are historical.
 

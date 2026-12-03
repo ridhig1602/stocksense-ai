@@ -85,6 +85,8 @@ For a production-mode local preview, run `npm run build`, then start `npm run st
 
 To use your own data, open Data Studio, upload CSV/XLSX, review mapping/validation, then **Confirm & process**. Optional missing fields remain unavailable. Forecasting needs at least 42 consecutive observed non-negative daily quantities; product forecasts also need product identity. Aggregate quantities must have compatible units. Sample schema and upload guidance are available in the application.
 
+For a repeatable upload test, use the generated files in [docs/sample-data](docs/sample-data), or recreate them with `.venv/bin/python scripts/generate-upload-samples.py`.
+
 ## Actual synthetic model evaluation
 
 Seed **20261129**; six products, 2,190 rows, 365 daily observations in 2025. Chronological split: 309 training / 28 validation / 28 test days, with 14 training days used for lag warmup. Models are selected on validation MAE only; held-out test results do not influence selection.
